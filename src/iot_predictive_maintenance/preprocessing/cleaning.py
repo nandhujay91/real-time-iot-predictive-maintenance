@@ -18,6 +18,7 @@ class SensorDataCleaner:
     """Clean historical industrial sensor data in chunks."""
 
     TIMESTAMP_COLUMN = "timestamp"
+    TIMESTAMP_FORMAT = "%Y-%m-%d %H:%M:%S"
 
     OPTIONAL_COLUMNS = {
         "Unnamed: 0",
@@ -91,9 +92,10 @@ class SensorDataCleaner:
                     errors="ignore",
                 )
 
-                # Parse timestamps.
+                # Parse timestamps using the verified dataset format.
                 chunk[self.TIMESTAMP_COLUMN] = pd.to_datetime(
                     chunk[self.TIMESTAMP_COLUMN],
+                    format=self.TIMESTAMP_FORMAT,
                     errors="coerce",
                 )
 
@@ -150,9 +152,7 @@ class SensorDataCleaner:
                 # Remove rows with invalid timestamps.
                 chunk = chunk.loc[~invalid_timestamp_mask].copy()
 
-                # Correct per-chunk row accounting.
                 removed_rows += chunk_rows_before_filtering - len(chunk)
-
                 cleaned_rows += len(chunk)
 
                 # Write cleaned chunk.
@@ -161,7 +161,7 @@ class SensorDataCleaner:
                     mode="w" if first_chunk else "a",
                     header=first_chunk,
                     index=False,
-                    date_format="%Y-%m-%d %H:%M:%S",
+                    date_format=self.TIMESTAMP_FORMAT,
                 )
 
                 first_chunk = False

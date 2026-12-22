@@ -1,0 +1,2483 @@
+{
+    "dataset": "data\\processed\\metropt3_cleaned.csv",
+    "total_rows": 1516948,
+    "valid_timestamps": 1516948,
+    "invalid_timestamps": 0,
+    "gap_threshold_seconds": 20.0,
+    "total_gaps": 351,
+    "total_segments": 352,
+    "segment_statistics": {
+        "minimum_rows": 29,
+        "maximum_rows": 36599,
+        "average_rows": 4309.511363636364,
+        "minimum_duration_seconds": 277.0,
+        "maximum_duration_seconds": 362791.0,
+        "average_duration_seconds": 43019.536931818184
+    },
+    "segments": [
+        {
+            "segment_id": 1,
+            "rows": 4654,
+            "start": "2020-02-01T00:00:00",
+            "end": "2020-02-01T12:48:40",
+            "duration_seconds": 46120.0
+        },
+        {
+            "segment_id": 2,
+            "rows": 2460,
+            "start": "2020-02-01T12:53:47",
+            "end": "2020-02-01T19:40:04",
+            "duration_seconds": 24377.0
+        },
+        {
+            "segment_id": 3,
+            "rows": 30,
+            "start": "2020-02-01T23:15:33",
+            "end": "2020-02-01T23:20:21",
+            "duration_seconds": 288.0
+        },
+        {
+            "segment_id": 4,
+            "rows": 1110,
+            "start": "2020-02-02T04:34:27",
+            "end": "2020-02-02T07:37:40",
+            "duration_seconds": 10993.0
+        },
+        {
+            "segment_id": 5,
+            "rows": 23550,
+            "start": "2020-02-02T07:41:52",
+            "end": "2020-02-05T00:32:21",
+            "duration_seconds": 233429.0
+        },
+        {
+            "segment_id": 6,
+            "rows": 150,
+            "start": "2020-02-05T00:43:00",
+            "end": "2020-02-05T01:07:37",
+            "duration_seconds": 1477.0
+        },
+        {
+            "segment_id": 7,
+            "rows": 7860,
+            "start": "2020-02-05T04:28:42",
+            "end": "2020-02-06T02:07:01",
+            "duration_seconds": 77899.0
+        },
+        {
+            "segment_id": 8,
+            "rows": 2280,
+            "start": "2020-02-06T07:52:21",
+            "end": "2020-02-06T14:08:53",
+            "duration_seconds": 22592.0
+        },
+        {
+            "segment_id": 9,
+            "rows": 1800,
+            "start": "2020-02-06T14:19:23",
+            "end": "2020-02-06T19:16:35",
+            "duration_seconds": 17832.0
+        },
+        {
+            "segment_id": 10,
+            "rows": 90,
+            "start": "2020-02-06T23:33:19",
+            "end": "2020-02-06T23:48:02",
+            "duration_seconds": 883.0
+        },
+        {
+            "segment_id": 11,
+            "rows": 4440,
+            "start": "2020-02-07T04:28:13",
+            "end": "2020-02-07T16:41:38",
+            "duration_seconds": 44005.0
+        },
+        {
+            "segment_id": 12,
+            "rows": 3240,
+            "start": "2020-02-07T16:48:31",
+            "end": "2020-02-08T01:43:37",
+            "duration_seconds": 32106.0
+        },
+        {
+            "segment_id": 13,
+            "rows": 8250,
+            "start": "2020-02-08T01:48:25",
+            "end": "2020-02-09T00:31:08",
+            "duration_seconds": 81763.0
+        },
+        {
+            "segment_id": 14,
+            "rows": 60,
+            "start": "2020-02-09T00:40:11",
+            "end": "2020-02-09T00:49:56",
+            "duration_seconds": 585.0
+        },
+        {
+            "segment_id": 15,
+            "rows": 7230,
+            "start": "2020-02-09T04:38:36",
+            "end": "2020-02-10T00:33:00",
+            "duration_seconds": 71664.0
+        },
+        {
+            "segment_id": 16,
+            "rows": 240,
+            "start": "2020-02-10T00:37:31",
+            "end": "2020-02-10T01:17:01",
+            "duration_seconds": 2370.0
+        },
+        {
+            "segment_id": 17,
+            "rows": 7230,
+            "start": "2020-02-10T04:39:03",
+            "end": "2020-02-11T00:33:17",
+            "duration_seconds": 71654.0
+        },
+        {
+            "segment_id": 18,
+            "rows": 210,
+            "start": "2020-02-11T00:41:37",
+            "end": "2020-02-11T01:16:09",
+            "duration_seconds": 2072.0
+        },
+        {
+            "segment_id": 19,
+            "rows": 7290,
+            "start": "2020-02-11T04:40:24",
+            "end": "2020-02-12T00:44:38",
+            "duration_seconds": 72254.0
+        },
+        {
+            "segment_id": 20,
+            "rows": 60,
+            "start": "2020-02-12T00:59:50",
+            "end": "2020-02-12T01:09:35",
+            "duration_seconds": 585.0
+        },
+        {
+            "segment_id": 21,
+            "rows": 30,
+            "start": "2020-02-12T04:29:44",
+            "end": "2020-02-12T04:34:31",
+            "duration_seconds": 287.0
+        },
+        {
+            "segment_id": 22,
+            "rows": 14520,
+            "start": "2020-02-12T04:44:55",
+            "end": "2020-02-13T20:43:35",
+            "duration_seconds": 143920.0
+        },
+        {
+            "segment_id": 23,
+            "rows": 30,
+            "start": "2020-02-14T00:49:50",
+            "end": "2020-02-14T00:54:38",
+            "duration_seconds": 288.0
+        },
+        {
+            "segment_id": 24,
+            "rows": 24360,
+            "start": "2020-02-14T04:59:53",
+            "end": "2020-02-17T00:04:08",
+            "duration_seconds": 241455.0
+        },
+        {
+            "segment_id": 25,
+            "rows": 30,
+            "start": "2020-02-17T00:26:00",
+            "end": "2020-02-17T00:30:48",
+            "duration_seconds": 288.0
+        },
+        {
+            "segment_id": 26,
+            "rows": 15870,
+            "start": "2020-02-17T04:37:17",
+            "end": "2020-02-19T00:18:55",
+            "duration_seconds": 157298.0
+        },
+        {
+            "segment_id": 27,
+            "rows": 3060,
+            "start": "2020-02-19T00:28:09",
+            "end": "2020-02-19T08:53:31",
+            "duration_seconds": 30322.0
+        },
+        {
+            "segment_id": 28,
+            "rows": 4050,
+            "start": "2020-02-19T09:01:53",
+            "end": "2020-02-19T20:10:50",
+            "duration_seconds": 40137.0
+        },
+        {
+            "segment_id": 29,
+            "rows": 60,
+            "start": "2020-02-20T01:24:21",
+            "end": "2020-02-20T01:34:06",
+            "duration_seconds": 585.0
+        },
+        {
+            "segment_id": 30,
+            "rows": 24690,
+            "start": "2020-02-20T04:34:48",
+            "end": "2020-02-23T00:33:49",
+            "duration_seconds": 244741.0
+        },
+        {
+            "segment_id": 31,
+            "rows": 90,
+            "start": "2020-02-23T01:34:03",
+            "end": "2020-02-23T01:48:45",
+            "duration_seconds": 882.0
+        },
+        {
+            "segment_id": 32,
+            "rows": 6810,
+            "start": "2020-02-23T05:03:04",
+            "end": "2020-02-23T23:47:57",
+            "duration_seconds": 67493.0
+        },
+        {
+            "segment_id": 33,
+            "rows": 14700,
+            "start": "2020-02-24T07:46:31",
+            "end": "2020-02-26T00:14:59",
+            "duration_seconds": 145708.0
+        },
+        {
+            "segment_id": 34,
+            "rows": 30,
+            "start": "2020-02-26T02:11:32",
+            "end": "2020-02-26T02:16:19",
+            "duration_seconds": 287.0
+        },
+        {
+            "segment_id": 35,
+            "rows": 15060,
+            "start": "2020-02-26T04:23:21",
+            "end": "2020-02-27T21:51:14",
+            "duration_seconds": 149273.0
+        },
+        {
+            "segment_id": 36,
+            "rows": 9226,
+            "start": "2020-02-27T22:32:59",
+            "end": "2020-02-28T23:57:08",
+            "duration_seconds": 91449.0
+        },
+        {
+            "segment_id": 37,
+            "rows": 14833,
+            "start": "2020-03-01T04:00:09",
+            "end": "2020-03-02T20:50:37",
+            "duration_seconds": 147028.0
+        },
+        {
+            "segment_id": 38,
+            "rows": 360,
+            "start": "2020-03-03T02:51:45",
+            "end": "2020-03-03T03:51:04",
+            "duration_seconds": 3559.0
+        },
+        {
+            "segment_id": 39,
+            "rows": 2398,
+            "start": "2020-03-03T03:53:14",
+            "end": "2020-03-03T10:29:17",
+            "duration_seconds": 23763.0
+        },
+        {
+            "segment_id": 40,
+            "rows": 6269,
+            "start": "2020-03-03T11:37:39",
+            "end": "2020-03-04T04:53:05",
+            "duration_seconds": 62126.0
+        },
+        {
+            "segment_id": 41,
+            "rows": 720,
+            "start": "2020-03-04T04:57:11",
+            "end": "2020-03-04T06:55:57",
+            "duration_seconds": 7126.0
+        },
+        {
+            "segment_id": 42,
+            "rows": 8369,
+            "start": "2020-03-04T07:00:02",
+            "end": "2020-03-05T06:02:43",
+            "duration_seconds": 82961.0
+        },
+        {
+            "segment_id": 43,
+            "rows": 6750,
+            "start": "2020-03-05T06:07:05",
+            "end": "2020-03-06T00:42:05",
+            "duration_seconds": 66900.0
+        },
+        {
+            "segment_id": 44,
+            "rows": 90,
+            "start": "2020-03-06T00:46:48",
+            "end": "2020-03-06T01:01:32",
+            "duration_seconds": 884.0
+        },
+        {
+            "segment_id": 45,
+            "rows": 3171,
+            "start": "2020-03-06T02:22:22",
+            "end": "2020-03-06T11:06:13",
+            "duration_seconds": 31431.0
+        },
+        {
+            "segment_id": 46,
+            "rows": 4675,
+            "start": "2020-03-06T12:52:29",
+            "end": "2020-03-07T01:44:38",
+            "duration_seconds": 46329.0
+        },
+        {
+            "segment_id": 47,
+            "rows": 210,
+            "start": "2020-03-07T01:53:53",
+            "end": "2020-03-07T02:28:25",
+            "duration_seconds": 2072.0
+        },
+        {
+            "segment_id": 48,
+            "rows": 29,
+            "start": "2020-03-07T10:39:40",
+            "end": "2020-03-07T10:44:17",
+            "duration_seconds": 277.0
+        },
+        {
+            "segment_id": 49,
+            "rows": 12118,
+            "start": "2020-03-07T18:01:29",
+            "end": "2020-03-09T03:23:26",
+            "duration_seconds": 120117.0
+        },
+        {
+            "segment_id": 50,
+            "rows": 6270,
+            "start": "2020-03-09T03:28:19",
+            "end": "2020-03-09T20:44:02",
+            "duration_seconds": 62143.0
+        },
+        {
+            "segment_id": 51,
+            "rows": 450,
+            "start": "2020-03-10T00:36:31",
+            "end": "2020-03-10T01:50:41",
+            "duration_seconds": 4450.0
+        },
+        {
+            "segment_id": 52,
+            "rows": 11969,
+            "start": "2020-03-10T03:00:12",
+            "end": "2020-03-11T11:57:28",
+            "duration_seconds": 118636.0
+        },
+        {
+            "segment_id": 53,
+            "rows": 90,
+            "start": "2020-03-11T17:58:43",
+            "end": "2020-03-11T18:13:25",
+            "duration_seconds": 882.0
+        },
+        {
+            "segment_id": 54,
+            "rows": 148,
+            "start": "2020-03-11T18:29:41",
+            "end": "2020-03-11T18:59:14",
+            "duration_seconds": 1773.0
+        },
+        {
+            "segment_id": 55,
+            "rows": 150,
+            "start": "2020-03-11T19:12:30",
+            "end": "2020-03-11T19:37:07",
+            "duration_seconds": 1477.0
+        },
+        {
+            "segment_id": 56,
+            "rows": 5607,
+            "start": "2020-03-11T22:38:18",
+            "end": "2020-03-12T14:04:37",
+            "duration_seconds": 55579.0
+        },
+        {
+            "segment_id": 57,
+            "rows": 180,
+            "start": "2020-03-12T14:11:12",
+            "end": "2020-03-12T14:40:45",
+            "duration_seconds": 1773.0
+        },
+        {
+            "segment_id": 58,
+            "rows": 300,
+            "start": "2020-03-12T15:28:36",
+            "end": "2020-03-12T16:18:00",
+            "duration_seconds": 2964.0
+        },
+        {
+            "segment_id": 59,
+            "rows": 270,
+            "start": "2020-03-12T16:37:18",
+            "end": "2020-03-12T17:21:44",
+            "duration_seconds": 2666.0
+        },
+        {
+            "segment_id": 60,
+            "rows": 540,
+            "start": "2020-03-12T17:29:11",
+            "end": "2020-03-12T18:58:15",
+            "duration_seconds": 5344.0
+        },
+        {
+            "segment_id": 61,
+            "rows": 414,
+            "start": "2020-03-12T19:02:34",
+            "end": "2020-03-12T20:10:49",
+            "duration_seconds": 4095.0
+        },
+        {
+            "segment_id": 62,
+            "rows": 4085,
+            "start": "2020-03-12T20:11:10",
+            "end": "2020-03-13T07:25:50",
+            "duration_seconds": 40480.0
+        },
+        {
+            "segment_id": 63,
+            "rows": 6570,
+            "start": "2020-03-13T07:28:44",
+            "end": "2020-03-14T01:33:56",
+            "duration_seconds": 65112.0
+        },
+        {
+            "segment_id": 64,
+            "rows": 60,
+            "start": "2020-03-14T02:56:01",
+            "end": "2020-03-14T03:05:45",
+            "duration_seconds": 584.0
+        },
+        {
+            "segment_id": 65,
+            "rows": 6779,
+            "start": "2020-03-14T06:29:10",
+            "end": "2020-03-15T01:09:00",
+            "duration_seconds": 67190.0
+        },
+        {
+            "segment_id": 66,
+            "rows": 600,
+            "start": "2020-03-15T08:28:45",
+            "end": "2020-03-15T10:07:43",
+            "duration_seconds": 5938.0
+        },
+        {
+            "segment_id": 67,
+            "rows": 2520,
+            "start": "2020-03-15T10:11:31",
+            "end": "2020-03-15T17:07:42",
+            "duration_seconds": 24971.0
+        },
+        {
+            "segment_id": 68,
+            "rows": 59,
+            "start": "2020-03-15T17:08:03",
+            "end": "2020-03-15T17:17:38",
+            "duration_seconds": 575.0
+        },
+        {
+            "segment_id": 69,
+            "rows": 149,
+            "start": "2020-03-15T23:25:28",
+            "end": "2020-03-15T23:49:56",
+            "duration_seconds": 1468.0
+        },
+        {
+            "segment_id": 70,
+            "rows": 15058,
+            "start": "2020-03-16T04:31:47",
+            "end": "2020-03-17T21:59:17",
+            "duration_seconds": 149250.0
+        },
+        {
+            "segment_id": 71,
+            "rows": 16950,
+            "start": "2020-03-17T22:26:43",
+            "end": "2020-03-19T21:06:46",
+            "duration_seconds": 168003.0
+        },
+        {
+            "segment_id": 72,
+            "rows": 2309,
+            "start": "2020-03-20T06:25:41",
+            "end": "2020-03-20T12:46:58",
+            "duration_seconds": 22877.0
+        },
+        {
+            "segment_id": 73,
+            "rows": 1610,
+            "start": "2020-03-20T12:50:47",
+            "end": "2020-03-20T17:16:38",
+            "duration_seconds": 15951.0
+        },
+        {
+            "segment_id": 74,
+            "rows": 2828,
+            "start": "2020-03-20T17:17:00",
+            "end": "2020-03-21T01:03:59",
+            "duration_seconds": 28019.0
+        },
+        {
+            "segment_id": 75,
+            "rows": 269,
+            "start": "2020-03-21T02:18:38",
+            "end": "2020-03-21T03:02:54",
+            "duration_seconds": 2656.0
+        },
+        {
+            "segment_id": 76,
+            "rows": 25440,
+            "start": "2020-03-21T03:04:44",
+            "end": "2020-03-24T01:07:26",
+            "duration_seconds": 252162.0
+        },
+        {
+            "segment_id": 77,
+            "rows": 30,
+            "start": "2020-03-24T01:12:31",
+            "end": "2020-03-24T01:17:20",
+            "duration_seconds": 289.0
+        },
+        {
+            "segment_id": 78,
+            "rows": 36599,
+            "start": "2020-03-24T04:03:08",
+            "end": "2020-03-28T08:49:39",
+            "duration_seconds": 362791.0
+        },
+        {
+            "segment_id": 79,
+            "rows": 7529,
+            "start": "2020-03-28T23:05:32",
+            "end": "2020-03-29T19:49:14",
+            "duration_seconds": 74622.0
+        },
+        {
+            "segment_id": 80,
+            "rows": 240,
+            "start": "2020-03-30T07:33:30",
+            "end": "2020-03-30T08:13:00",
+            "duration_seconds": 2370.0
+        },
+        {
+            "segment_id": 81,
+            "rows": 1050,
+            "start": "2020-03-30T08:21:21",
+            "end": "2020-03-30T11:14:39",
+            "duration_seconds": 10398.0
+        },
+        {
+            "segment_id": 82,
+            "rows": 18150,
+            "start": "2020-03-30T11:17:20",
+            "end": "2020-04-01T13:15:40",
+            "duration_seconds": 179900.0
+        },
+        {
+            "segment_id": 83,
+            "rows": 570,
+            "start": "2020-04-02T09:59:17",
+            "end": "2020-04-02T11:33:16",
+            "duration_seconds": 5639.0
+        },
+        {
+            "segment_id": 84,
+            "rows": 599,
+            "start": "2020-04-02T14:52:34",
+            "end": "2020-04-02T16:31:21",
+            "duration_seconds": 5927.0
+        },
+        {
+            "segment_id": 85,
+            "rows": 3914,
+            "start": "2020-04-02T16:36:39",
+            "end": "2020-04-03T03:23:08",
+            "duration_seconds": 38789.0
+        },
+        {
+            "segment_id": 86,
+            "rows": 6045,
+            "start": "2020-04-03T03:23:29",
+            "end": "2020-04-03T20:02:02",
+            "duration_seconds": 59913.0
+        },
+        {
+            "segment_id": 87,
+            "rows": 19228,
+            "start": "2020-04-04T02:32:23",
+            "end": "2020-04-06T07:28:58",
+            "duration_seconds": 190595.0
+        },
+        {
+            "segment_id": 88,
+            "rows": 750,
+            "start": "2020-04-06T09:55:32",
+            "end": "2020-04-06T11:59:15",
+            "duration_seconds": 7423.0
+        },
+        {
+            "segment_id": 89,
+            "rows": 2391,
+            "start": "2020-04-06T14:09:04",
+            "end": "2020-04-06T20:43:51",
+            "duration_seconds": 23687.0
+        },
+        {
+            "segment_id": 90,
+            "rows": 2467,
+            "start": "2020-04-06T20:44:12",
+            "end": "2020-04-07T03:31:38",
+            "duration_seconds": 24446.0
+        },
+        {
+            "segment_id": 91,
+            "rows": 600,
+            "start": "2020-04-07T03:34:44",
+            "end": "2020-04-07T05:13:41",
+            "duration_seconds": 5937.0
+        },
+        {
+            "segment_id": 92,
+            "rows": 1650,
+            "start": "2020-04-07T05:19:32",
+            "end": "2020-04-07T09:52:00",
+            "duration_seconds": 16348.0
+        },
+        {
+            "segment_id": 93,
+            "rows": 150,
+            "start": "2020-04-07T09:58:33",
+            "end": "2020-04-07T10:23:10",
+            "duration_seconds": 1477.0
+        },
+        {
+            "segment_id": 94,
+            "rows": 60,
+            "start": "2020-04-07T10:25:32",
+            "end": "2020-04-07T10:35:17",
+            "duration_seconds": 585.0
+        },
+        {
+            "segment_id": 95,
+            "rows": 90,
+            "start": "2020-04-07T10:37:07",
+            "end": "2020-04-07T10:51:51",
+            "duration_seconds": 884.0
+        },
+        {
+            "segment_id": 96,
+            "rows": 307,
+            "start": "2020-04-07T11:25:40",
+            "end": "2020-04-07T12:16:13",
+            "duration_seconds": 3033.0
+        },
+        {
+            "segment_id": 97,
+            "rows": 1110,
+            "start": "2020-04-07T12:26:58",
+            "end": "2020-04-07T15:30:12",
+            "duration_seconds": 10994.0
+        },
+        {
+            "segment_id": 98,
+            "rows": 390,
+            "start": "2020-04-07T15:34:28",
+            "end": "2020-04-07T16:38:44",
+            "duration_seconds": 3856.0
+        },
+        {
+            "segment_id": 99,
+            "rows": 179,
+            "start": "2020-04-07T17:21:13",
+            "end": "2020-04-07T17:50:37",
+            "duration_seconds": 1764.0
+        },
+        {
+            "segment_id": 100,
+            "rows": 1019,
+            "start": "2020-04-07T17:54:46",
+            "end": "2020-04-07T20:42:55",
+            "duration_seconds": 10089.0
+        },
+        {
+            "segment_id": 101,
+            "rows": 29,
+            "start": "2020-04-07T20:49:21",
+            "end": "2020-04-07T20:53:59",
+            "duration_seconds": 278.0
+        },
+        {
+            "segment_id": 102,
+            "rows": 8279,
+            "start": "2020-04-07T20:54:20",
+            "end": "2020-04-08T19:41:49",
+            "duration_seconds": 82049.0
+        },
+        {
+            "segment_id": 103,
+            "rows": 30,
+            "start": "2020-04-09T01:41:07",
+            "end": "2020-04-09T01:45:55",
+            "duration_seconds": 288.0
+        },
+        {
+            "segment_id": 104,
+            "rows": 30,
+            "start": "2020-04-09T04:52:48",
+            "end": "2020-04-09T04:57:35",
+            "duration_seconds": 287.0
+        },
+        {
+            "segment_id": 105,
+            "rows": 15839,
+            "start": "2020-04-09T04:59:55",
+            "end": "2020-04-11T00:36:21",
+            "duration_seconds": 156986.0
+        },
+        {
+            "segment_id": 106,
+            "rows": 30,
+            "start": "2020-04-11T00:57:17",
+            "end": "2020-04-11T01:02:05",
+            "duration_seconds": 288.0
+        },
+        {
+            "segment_id": 107,
+            "rows": 7079,
+            "start": "2020-04-11T04:47:14",
+            "end": "2020-04-12T00:16:32",
+            "duration_seconds": 70158.0
+        },
+        {
+            "segment_id": 108,
+            "rows": 30,
+            "start": "2020-04-12T01:05:30",
+            "end": "2020-04-12T01:10:17",
+            "duration_seconds": 287.0
+        },
+        {
+            "segment_id": 109,
+            "rows": 7379,
+            "start": "2020-04-12T04:44:35",
+            "end": "2020-04-13T01:03:33",
+            "duration_seconds": 73138.0
+        },
+        {
+            "segment_id": 110,
+            "rows": 2088,
+            "start": "2020-04-13T04:33:28",
+            "end": "2020-04-13T10:18:16",
+            "duration_seconds": 20688.0
+        },
+        {
+            "segment_id": 111,
+            "rows": 71,
+            "start": "2020-04-13T10:18:39",
+            "end": "2020-04-13T10:30:13",
+            "duration_seconds": 694.0
+        },
+        {
+            "segment_id": 112,
+            "rows": 957,
+            "start": "2020-04-13T16:39:08",
+            "end": "2020-04-13T19:27:16",
+            "duration_seconds": 10088.0
+        },
+        {
+            "segment_id": 113,
+            "rows": 60,
+            "start": "2020-04-14T00:39:14",
+            "end": "2020-04-14T00:48:58",
+            "duration_seconds": 584.0
+        },
+        {
+            "segment_id": 114,
+            "rows": 6269,
+            "start": "2020-04-14T02:32:26",
+            "end": "2020-04-14T19:47:53",
+            "duration_seconds": 62127.0
+        },
+        {
+            "segment_id": 115,
+            "rows": 60,
+            "start": "2020-04-15T00:25:12",
+            "end": "2020-04-15T00:34:57",
+            "duration_seconds": 585.0
+        },
+        {
+            "segment_id": 116,
+            "rows": 8548,
+            "start": "2020-04-15T00:56:50",
+            "end": "2020-04-16T00:28:54",
+            "duration_seconds": 84724.0
+        },
+        {
+            "segment_id": 117,
+            "rows": 30,
+            "start": "2020-04-16T00:51:18",
+            "end": "2020-04-16T00:56:05",
+            "duration_seconds": 287.0
+        },
+        {
+            "segment_id": 118,
+            "rows": 8009,
+            "start": "2020-04-16T02:27:49",
+            "end": "2020-04-17T00:30:49",
+            "duration_seconds": 79380.0
+        },
+        {
+            "segment_id": 119,
+            "rows": 30,
+            "start": "2020-04-17T00:39:11",
+            "end": "2020-04-17T00:43:58",
+            "duration_seconds": 287.0
+        },
+        {
+            "segment_id": 120,
+            "rows": 6175,
+            "start": "2020-04-17T04:38:50",
+            "end": "2020-04-18T00:18:07",
+            "duration_seconds": 70757.0
+        },
+        {
+            "segment_id": 121,
+            "rows": 9330,
+            "start": "2020-04-18T00:23:59",
+            "end": "2020-04-19T02:05:11",
+            "duration_seconds": 92472.0
+        },
+        {
+            "segment_id": 122,
+            "rows": 30,
+            "start": "2020-04-19T02:09:41",
+            "end": "2020-04-19T02:14:28",
+            "duration_seconds": 287.0
+        },
+        {
+            "segment_id": 123,
+            "rows": 15627,
+            "start": "2020-04-19T02:36:50",
+            "end": "2020-04-21T01:16:52",
+            "duration_seconds": 168002.0
+        },
+        {
+            "segment_id": 124,
+            "rows": 120,
+            "start": "2020-04-21T01:53:45",
+            "end": "2020-04-21T02:13:26",
+            "duration_seconds": 1181.0
+        },
+        {
+            "segment_id": 125,
+            "rows": 30,
+            "start": "2020-04-21T02:16:01",
+            "end": "2020-04-21T02:20:49",
+            "duration_seconds": 288.0
+        },
+        {
+            "segment_id": 126,
+            "rows": 294,
+            "start": "2020-04-21T02:25:48",
+            "end": "2020-04-21T03:14:14",
+            "duration_seconds": 2906.0
+        },
+        {
+            "segment_id": 127,
+            "rows": 5975,
+            "start": "2020-04-21T03:14:35",
+            "end": "2020-04-21T19:41:35",
+            "duration_seconds": 59220.0
+        },
+        {
+            "segment_id": 128,
+            "rows": 150,
+            "start": "2020-04-22T00:15:40",
+            "end": "2020-04-22T00:40:16",
+            "duration_seconds": 1476.0
+        },
+        {
+            "segment_id": 129,
+            "rows": 8339,
+            "start": "2020-04-22T01:40:51",
+            "end": "2020-04-23T00:38:20",
+            "duration_seconds": 82649.0
+        },
+        {
+            "segment_id": 130,
+            "rows": 7319,
+            "start": "2020-04-23T04:21:10",
+            "end": "2020-04-24T00:30:09",
+            "duration_seconds": 72539.0
+        },
+        {
+            "segment_id": 131,
+            "rows": 8669,
+            "start": "2020-04-24T01:18:52",
+            "end": "2020-04-25T01:10:51",
+            "duration_seconds": 85919.0
+        },
+        {
+            "segment_id": 132,
+            "rows": 30,
+            "start": "2020-04-27T01:12:49",
+            "end": "2020-04-27T01:17:36",
+            "duration_seconds": 287.0
+        },
+        {
+            "segment_id": 133,
+            "rows": 6480,
+            "start": "2020-04-27T01:42:01",
+            "end": "2020-04-27T19:32:23",
+            "duration_seconds": 64222.0
+        },
+        {
+            "segment_id": 134,
+            "rows": 268,
+            "start": "2020-04-27T22:52:55",
+            "end": "2020-04-27T23:37:02",
+            "duration_seconds": 2647.0
+        },
+        {
+            "segment_id": 135,
+            "rows": 6809,
+            "start": "2020-04-28T01:02:01",
+            "end": "2020-04-28T19:46:46",
+            "duration_seconds": 67485.0
+        },
+        {
+            "segment_id": 136,
+            "rows": 120,
+            "start": "2020-04-29T00:25:12",
+            "end": "2020-04-29T00:44:51",
+            "duration_seconds": 1179.0
+        },
+        {
+            "segment_id": 137,
+            "rows": 8129,
+            "start": "2020-04-29T02:15:27",
+            "end": "2020-04-30T00:38:18",
+            "duration_seconds": 80571.0
+        },
+        {
+            "segment_id": 138,
+            "rows": 30,
+            "start": "2020-04-30T01:05:40",
+            "end": "2020-04-30T01:10:28",
+            "duration_seconds": 288.0
+        },
+        {
+            "segment_id": 139,
+            "rows": 3150,
+            "start": "2020-04-30T01:55:10",
+            "end": "2020-04-30T10:35:24",
+            "duration_seconds": 31214.0
+        },
+        {
+            "segment_id": 140,
+            "rows": 408,
+            "start": "2020-04-30T13:51:48",
+            "end": "2020-04-30T14:59:02",
+            "duration_seconds": 4034.0
+        },
+        {
+            "segment_id": 141,
+            "rows": 41,
+            "start": "2020-04-30T14:59:24",
+            "end": "2020-04-30T15:06:00",
+            "duration_seconds": 396.0
+        },
+        {
+            "segment_id": 142,
+            "rows": 29,
+            "start": "2020-04-30T23:34:46",
+            "end": "2020-04-30T23:39:23",
+            "duration_seconds": 277.0
+        },
+        {
+            "segment_id": 143,
+            "rows": 30,
+            "start": "2020-05-01T12:33:38",
+            "end": "2020-05-01T12:38:26",
+            "duration_seconds": 288.0
+        },
+        {
+            "segment_id": 144,
+            "rows": 4048,
+            "start": "2020-05-01T21:26:05",
+            "end": "2020-05-02T08:34:44",
+            "duration_seconds": 40119.0
+        },
+        {
+            "segment_id": 145,
+            "rows": 14278,
+            "start": "2020-05-02T09:20:13",
+            "end": "2020-05-04T00:39:04",
+            "duration_seconds": 141531.0
+        },
+        {
+            "segment_id": 146,
+            "rows": 90,
+            "start": "2020-05-04T01:30:53",
+            "end": "2020-05-04T01:45:36",
+            "duration_seconds": 883.0
+        },
+        {
+            "segment_id": 147,
+            "rows": 7319,
+            "start": "2020-05-04T04:27:07",
+            "end": "2020-05-05T00:36:03",
+            "duration_seconds": 72536.0
+        },
+        {
+            "segment_id": 148,
+            "rows": 30,
+            "start": "2020-05-05T00:48:41",
+            "end": "2020-05-05T00:53:28",
+            "duration_seconds": 287.0
+        },
+        {
+            "segment_id": 149,
+            "rows": 7349,
+            "start": "2020-05-05T04:21:38",
+            "end": "2020-05-06T00:35:37",
+            "duration_seconds": 72839.0
+        },
+        {
+            "segment_id": 150,
+            "rows": 30,
+            "start": "2020-05-06T00:50:37",
+            "end": "2020-05-06T00:55:24",
+            "duration_seconds": 287.0
+        },
+        {
+            "segment_id": 151,
+            "rows": 7918,
+            "start": "2020-05-06T02:48:35",
+            "end": "2020-05-07T00:36:31",
+            "duration_seconds": 78476.0
+        },
+        {
+            "segment_id": 152,
+            "rows": 30,
+            "start": "2020-05-07T00:56:49",
+            "end": "2020-05-07T01:01:36",
+            "duration_seconds": 287.0
+        },
+        {
+            "segment_id": 153,
+            "rows": 7979,
+            "start": "2020-05-07T02:36:08",
+            "end": "2020-05-08T00:34:11",
+            "duration_seconds": 79083.0
+        },
+        {
+            "segment_id": 154,
+            "rows": 30,
+            "start": "2020-05-08T00:46:22",
+            "end": "2020-05-08T00:51:10",
+            "duration_seconds": 288.0
+        },
+        {
+            "segment_id": 155,
+            "rows": 8099,
+            "start": "2020-05-08T02:18:00",
+            "end": "2020-05-09T00:35:52",
+            "duration_seconds": 80272.0
+        },
+        {
+            "segment_id": 156,
+            "rows": 30,
+            "start": "2020-05-09T00:54:49",
+            "end": "2020-05-09T00:59:37",
+            "duration_seconds": 288.0
+        },
+        {
+            "segment_id": 157,
+            "rows": 7409,
+            "start": "2020-05-09T03:22:52",
+            "end": "2020-05-09T23:46:46",
+            "duration_seconds": 73434.0
+        },
+        {
+            "segment_id": 158,
+            "rows": 180,
+            "start": "2020-05-10T00:01:44",
+            "end": "2020-05-10T00:31:17",
+            "duration_seconds": 1773.0
+        },
+        {
+            "segment_id": 159,
+            "rows": 149,
+            "start": "2020-05-10T22:48:58",
+            "end": "2020-05-10T23:13:25",
+            "duration_seconds": 1467.0
+        },
+        {
+            "segment_id": 160,
+            "rows": 6870,
+            "start": "2020-05-11T00:57:53",
+            "end": "2020-05-11T19:52:37",
+            "duration_seconds": 68084.0
+        },
+        {
+            "segment_id": 161,
+            "rows": 419,
+            "start": "2020-05-11T22:55:37",
+            "end": "2020-05-12T00:04:39",
+            "duration_seconds": 4142.0
+        },
+        {
+            "segment_id": 162,
+            "rows": 17549,
+            "start": "2020-05-12T00:37:43",
+            "end": "2020-05-14T00:56:48",
+            "duration_seconds": 173945.0
+        },
+        {
+            "segment_id": 163,
+            "rows": 60,
+            "start": "2020-05-14T01:08:18",
+            "end": "2020-05-14T01:18:03",
+            "duration_seconds": 585.0
+        },
+        {
+            "segment_id": 164,
+            "rows": 5610,
+            "start": "2020-05-14T04:35:32",
+            "end": "2020-05-14T20:02:10",
+            "duration_seconds": 55598.0
+        },
+        {
+            "segment_id": 165,
+            "rows": 328,
+            "start": "2020-05-14T22:51:58",
+            "end": "2020-05-14T23:45:59",
+            "duration_seconds": 3241.0
+        },
+        {
+            "segment_id": 166,
+            "rows": 7169,
+            "start": "2020-05-15T00:49:04",
+            "end": "2020-05-15T20:33:17",
+            "duration_seconds": 71053.0
+        },
+        {
+            "segment_id": 167,
+            "rows": 510,
+            "start": "2020-05-15T20:39:24",
+            "end": "2020-05-15T22:03:28",
+            "duration_seconds": 5044.0
+        },
+        {
+            "segment_id": 168,
+            "rows": 845,
+            "start": "2020-05-15T22:07:00",
+            "end": "2020-05-16T00:26:28",
+            "duration_seconds": 8368.0
+        },
+        {
+            "segment_id": 169,
+            "rows": 8454,
+            "start": "2020-05-16T00:26:49",
+            "end": "2020-05-16T23:43:25",
+            "duration_seconds": 83796.0
+        },
+        {
+            "segment_id": 170,
+            "rows": 90,
+            "start": "2020-05-17T01:31:51",
+            "end": "2020-05-17T01:46:33",
+            "duration_seconds": 882.0
+        },
+        {
+            "segment_id": 171,
+            "rows": 2609,
+            "start": "2020-05-17T03:52:43",
+            "end": "2020-05-17T11:03:36",
+            "duration_seconds": 25853.0
+        },
+        {
+            "segment_id": 172,
+            "rows": 148,
+            "start": "2020-05-17T23:10:01",
+            "end": "2020-05-17T23:34:19",
+            "duration_seconds": 1458.0
+        },
+        {
+            "segment_id": 173,
+            "rows": 6959,
+            "start": "2020-05-18T00:40:44",
+            "end": "2020-05-18T19:50:12",
+            "duration_seconds": 68968.0
+        },
+        {
+            "segment_id": 174,
+            "rows": 1620,
+            "start": "2020-05-18T19:56:14",
+            "end": "2020-05-19T00:23:43",
+            "duration_seconds": 16049.0
+        },
+        {
+            "segment_id": 175,
+            "rows": 150,
+            "start": "2020-05-19T00:29:12",
+            "end": "2020-05-19T00:53:49",
+            "duration_seconds": 1477.0
+        },
+        {
+            "segment_id": 176,
+            "rows": 570,
+            "start": "2020-05-19T01:06:34",
+            "end": "2020-05-19T02:40:33",
+            "duration_seconds": 5639.0
+        },
+        {
+            "segment_id": 177,
+            "rows": 13739,
+            "start": "2020-05-19T05:58:41",
+            "end": "2020-05-20T19:48:20",
+            "duration_seconds": 136179.0
+        },
+        {
+            "segment_id": 178,
+            "rows": 269,
+            "start": "2020-05-20T22:55:17",
+            "end": "2020-05-20T23:39:33",
+            "duration_seconds": 2656.0
+        },
+        {
+            "segment_id": 179,
+            "rows": 4871,
+            "start": "2020-05-21T05:55:44",
+            "end": "2020-05-21T19:20:19",
+            "duration_seconds": 48275.0
+        },
+        {
+            "segment_id": 180,
+            "rows": 8878,
+            "start": "2020-05-21T19:28:14",
+            "end": "2020-05-22T19:54:49",
+            "duration_seconds": 87995.0
+        },
+        {
+            "segment_id": 181,
+            "rows": 29,
+            "start": "2020-05-23T00:05:05",
+            "end": "2020-05-23T00:09:43",
+            "duration_seconds": 278.0
+        },
+        {
+            "segment_id": 182,
+            "rows": 8429,
+            "start": "2020-05-23T00:40:20",
+            "end": "2020-05-23T23:52:39",
+            "duration_seconds": 83539.0
+        },
+        {
+            "segment_id": 183,
+            "rows": 210,
+            "start": "2020-05-24T00:04:49",
+            "end": "2020-05-24T00:39:23",
+            "duration_seconds": 2074.0
+        },
+        {
+            "segment_id": 184,
+            "rows": 6840,
+            "start": "2020-05-25T01:14:14",
+            "end": "2020-05-25T20:04:05",
+            "duration_seconds": 67791.0
+        },
+        {
+            "segment_id": 185,
+            "rows": 89,
+            "start": "2020-05-25T23:49:52",
+            "end": "2020-05-26T00:04:24",
+            "duration_seconds": 872.0
+        },
+        {
+            "segment_id": 186,
+            "rows": 9667,
+            "start": "2020-05-26T06:01:00",
+            "end": "2020-05-27T13:43:45",
+            "duration_seconds": 114165.0
+        },
+        {
+            "segment_id": 187,
+            "rows": 3983,
+            "start": "2020-05-27T13:53:52",
+            "end": "2020-05-28T03:16:28",
+            "duration_seconds": 48156.0
+        },
+        {
+            "segment_id": 188,
+            "rows": 60,
+            "start": "2020-05-28T03:22:24",
+            "end": "2020-05-28T03:32:10",
+            "duration_seconds": 586.0
+        },
+        {
+            "segment_id": 189,
+            "rows": 7590,
+            "start": "2020-05-28T03:37:20",
+            "end": "2020-05-29T00:31:05",
+            "duration_seconds": 75225.0
+        },
+        {
+            "segment_id": 190,
+            "rows": 210,
+            "start": "2020-05-29T01:32:59",
+            "end": "2020-05-29T02:07:31",
+            "duration_seconds": 2072.0
+        },
+        {
+            "segment_id": 191,
+            "rows": 60,
+            "start": "2020-05-29T04:23:59",
+            "end": "2020-05-29T04:33:43",
+            "duration_seconds": 584.0
+        },
+        {
+            "segment_id": 192,
+            "rows": 9869,
+            "start": "2020-05-29T04:42:26",
+            "end": "2020-05-30T07:52:44",
+            "duration_seconds": 97818.0
+        },
+        {
+            "segment_id": 193,
+            "rows": 5940,
+            "start": "2020-05-30T08:09:20",
+            "end": "2020-05-31T00:30:29",
+            "duration_seconds": 58869.0
+        },
+        {
+            "segment_id": 194,
+            "rows": 90,
+            "start": "2020-05-31T00:51:09",
+            "end": "2020-05-31T01:05:51",
+            "duration_seconds": 882.0
+        },
+        {
+            "segment_id": 195,
+            "rows": 7019,
+            "start": "2020-05-31T04:30:20",
+            "end": "2020-05-31T23:49:44",
+            "duration_seconds": 69564.0
+        },
+        {
+            "segment_id": 196,
+            "rows": 10649,
+            "start": "2020-06-01T00:32:02",
+            "end": "2020-06-02T05:51:06",
+            "duration_seconds": 105544.0
+        },
+        {
+            "segment_id": 197,
+            "rows": 390,
+            "start": "2020-06-02T05:53:47",
+            "end": "2020-06-02T06:58:04",
+            "duration_seconds": 3857.0
+        },
+        {
+            "segment_id": 198,
+            "rows": 1081,
+            "start": "2020-06-02T07:01:37",
+            "end": "2020-06-02T10:00:05",
+            "duration_seconds": 10708.0
+        },
+        {
+            "segment_id": 199,
+            "rows": 406,
+            "start": "2020-06-02T18:47:39",
+            "end": "2020-06-02T19:54:35",
+            "duration_seconds": 4016.0
+        },
+        {
+            "segment_id": 200,
+            "rows": 599,
+            "start": "2020-06-02T20:50:54",
+            "end": "2020-06-02T22:29:42",
+            "duration_seconds": 5928.0
+        },
+        {
+            "segment_id": 201,
+            "rows": 7552,
+            "start": "2020-06-02T22:32:38",
+            "end": "2020-06-03T19:20:14",
+            "duration_seconds": 74856.0
+        },
+        {
+            "segment_id": 202,
+            "rows": 24168,
+            "start": "2020-06-03T21:22:39",
+            "end": "2020-06-06T15:55:17",
+            "duration_seconds": 239558.0
+        },
+        {
+            "segment_id": 203,
+            "rows": 2369,
+            "start": "2020-06-06T19:42:19",
+            "end": "2020-06-07T02:13:34",
+            "duration_seconds": 23475.0
+        },
+        {
+            "segment_id": 204,
+            "rows": 4079,
+            "start": "2020-06-07T03:05:55",
+            "end": "2020-06-07T14:19:39",
+            "duration_seconds": 40424.0
+        },
+        {
+            "segment_id": 205,
+            "rows": 480,
+            "start": "2020-06-08T11:48:04",
+            "end": "2020-06-08T13:07:12",
+            "duration_seconds": 4748.0
+        },
+        {
+            "segment_id": 206,
+            "rows": 11038,
+            "start": "2020-06-08T13:40:16",
+            "end": "2020-06-09T20:03:34",
+            "duration_seconds": 109398.0
+        },
+        {
+            "segment_id": 207,
+            "rows": 5519,
+            "start": "2020-06-10T01:02:17",
+            "end": "2020-06-10T16:13:55",
+            "duration_seconds": 54698.0
+        },
+        {
+            "segment_id": 208,
+            "rows": 2400,
+            "start": "2020-06-10T16:21:05",
+            "end": "2020-06-10T22:57:28",
+            "duration_seconds": 23783.0
+        },
+        {
+            "segment_id": 209,
+            "rows": 1010,
+            "start": "2020-06-11T00:38:47",
+            "end": "2020-06-11T03:25:29",
+            "duration_seconds": 10002.0
+        },
+        {
+            "segment_id": 210,
+            "rows": 608,
+            "start": "2020-06-11T03:25:50",
+            "end": "2020-06-11T05:06:09",
+            "duration_seconds": 6019.0
+        },
+        {
+            "segment_id": 211,
+            "rows": 6780,
+            "start": "2020-06-11T05:11:17",
+            "end": "2020-06-11T23:51:10",
+            "duration_seconds": 67193.0
+        },
+        {
+            "segment_id": 212,
+            "rows": 4877,
+            "start": "2020-06-12T00:55:02",
+            "end": "2020-06-12T17:00:07",
+            "duration_seconds": 57905.0
+        },
+        {
+            "segment_id": 213,
+            "rows": 29,
+            "start": "2020-06-12T17:00:29",
+            "end": "2020-06-12T17:06:06",
+            "duration_seconds": 337.0
+        },
+        {
+            "segment_id": 214,
+            "rows": 19740,
+            "start": "2020-06-12T17:33:37",
+            "end": "2020-06-14T23:54:39",
+            "duration_seconds": 195662.0
+        },
+        {
+            "segment_id": 215,
+            "rows": 15539,
+            "start": "2020-06-15T00:59:00",
+            "end": "2020-06-16T19:45:57",
+            "duration_seconds": 154017.0
+        },
+        {
+            "segment_id": 216,
+            "rows": 4588,
+            "start": "2020-06-16T21:05:43",
+            "end": "2020-06-17T09:43:35",
+            "duration_seconds": 45472.0
+        },
+        {
+            "segment_id": 217,
+            "rows": 1466,
+            "start": "2020-06-17T11:22:37",
+            "end": "2020-06-17T15:24:36",
+            "duration_seconds": 14519.0
+        },
+        {
+            "segment_id": 218,
+            "rows": 62,
+            "start": "2020-06-17T15:25:06",
+            "end": "2020-06-17T15:35:10",
+            "duration_seconds": 604.0
+        },
+        {
+            "segment_id": 219,
+            "rows": 179,
+            "start": "2020-06-17T21:15:02",
+            "end": "2020-06-17T21:44:26",
+            "duration_seconds": 1764.0
+        },
+        {
+            "segment_id": 220,
+            "rows": 15568,
+            "start": "2020-06-18T04:57:54",
+            "end": "2020-06-19T23:49:50",
+            "duration_seconds": 154316.0
+        },
+        {
+            "segment_id": 221,
+            "rows": 239,
+            "start": "2020-06-20T00:31:57",
+            "end": "2020-06-20T01:11:16",
+            "duration_seconds": 2359.0
+        },
+        {
+            "segment_id": 222,
+            "rows": 8460,
+            "start": "2020-06-20T01:14:09",
+            "end": "2020-06-21T00:31:44",
+            "duration_seconds": 83855.0
+        },
+        {
+            "segment_id": 223,
+            "rows": 240,
+            "start": "2020-06-21T01:32:53",
+            "end": "2020-06-21T02:12:22",
+            "duration_seconds": 2369.0
+        },
+        {
+            "segment_id": 224,
+            "rows": 569,
+            "start": "2020-06-21T04:27:26",
+            "end": "2020-06-21T06:01:18",
+            "duration_seconds": 5632.0
+        },
+        {
+            "segment_id": 225,
+            "rows": 6420,
+            "start": "2020-06-21T06:07:53",
+            "end": "2020-06-21T23:48:20",
+            "duration_seconds": 63627.0
+        },
+        {
+            "segment_id": 226,
+            "rows": 150,
+            "start": "2020-06-22T00:10:14",
+            "end": "2020-06-22T00:34:50",
+            "duration_seconds": 1476.0
+        },
+        {
+            "segment_id": 227,
+            "rows": 1919,
+            "start": "2020-06-22T02:43:01",
+            "end": "2020-06-22T07:59:54",
+            "duration_seconds": 19013.0
+        },
+        {
+            "segment_id": 228,
+            "rows": 6081,
+            "start": "2020-06-22T08:05:36",
+            "end": "2020-06-23T02:56:00",
+            "duration_seconds": 67824.0
+        },
+        {
+            "segment_id": 229,
+            "rows": 14980,
+            "start": "2020-06-23T02:56:23",
+            "end": "2020-06-25T05:08:35",
+            "duration_seconds": 180732.0
+        },
+        {
+            "segment_id": 230,
+            "rows": 2490,
+            "start": "2020-06-25T05:13:16",
+            "end": "2020-06-25T12:04:28",
+            "duration_seconds": 24672.0
+        },
+        {
+            "segment_id": 231,
+            "rows": 5580,
+            "start": "2020-06-25T12:18:29",
+            "end": "2020-06-26T03:40:13",
+            "duration_seconds": 55304.0
+        },
+        {
+            "segment_id": 232,
+            "rows": 10320,
+            "start": "2020-06-26T03:46:35",
+            "end": "2020-06-27T08:11:25",
+            "duration_seconds": 102290.0
+        },
+        {
+            "segment_id": 233,
+            "rows": 59,
+            "start": "2020-06-27T10:02:49",
+            "end": "2020-06-27T10:12:23",
+            "duration_seconds": 574.0
+        },
+        {
+            "segment_id": 234,
+            "rows": 149,
+            "start": "2020-06-27T10:28:39",
+            "end": "2020-06-27T10:53:07",
+            "duration_seconds": 1468.0
+        },
+        {
+            "segment_id": 235,
+            "rows": 1769,
+            "start": "2020-06-28T23:07:43",
+            "end": "2020-06-29T03:59:51",
+            "duration_seconds": 17528.0
+        },
+        {
+            "segment_id": 236,
+            "rows": 7620,
+            "start": "2020-06-29T04:06:28",
+            "end": "2020-06-30T01:05:08",
+            "duration_seconds": 75520.0
+        },
+        {
+            "segment_id": 237,
+            "rows": 25980,
+            "start": "2020-06-30T01:09:59",
+            "end": "2020-07-03T00:42:06",
+            "duration_seconds": 257527.0
+        },
+        {
+            "segment_id": 238,
+            "rows": 60,
+            "start": "2020-07-03T01:32:33",
+            "end": "2020-07-03T01:42:18",
+            "duration_seconds": 585.0
+        },
+        {
+            "segment_id": 239,
+            "rows": 59,
+            "start": "2020-07-03T02:15:44",
+            "end": "2020-07-03T02:25:20",
+            "duration_seconds": 576.0
+        },
+        {
+            "segment_id": 240,
+            "rows": 30,
+            "start": "2020-07-03T02:30:35",
+            "end": "2020-07-03T02:35:23",
+            "duration_seconds": 288.0
+        },
+        {
+            "segment_id": 241,
+            "rows": 90,
+            "start": "2020-07-03T02:38:31",
+            "end": "2020-07-03T02:53:14",
+            "duration_seconds": 883.0
+        },
+        {
+            "segment_id": 242,
+            "rows": 90,
+            "start": "2020-07-03T02:57:59",
+            "end": "2020-07-03T03:12:41",
+            "duration_seconds": 882.0
+        },
+        {
+            "segment_id": 243,
+            "rows": 60,
+            "start": "2020-07-03T03:14:43",
+            "end": "2020-07-03T03:24:29",
+            "duration_seconds": 586.0
+        },
+        {
+            "segment_id": 244,
+            "rows": 8213,
+            "start": "2020-07-03T03:29:30",
+            "end": "2020-07-04T02:06:11",
+            "duration_seconds": 81401.0
+        },
+        {
+            "segment_id": 245,
+            "rows": 4355,
+            "start": "2020-07-04T02:06:37",
+            "end": "2020-07-04T14:05:54",
+            "duration_seconds": 43157.0
+        },
+        {
+            "segment_id": 246,
+            "rows": 14910,
+            "start": "2020-07-04T14:09:38",
+            "end": "2020-07-06T07:12:53",
+            "duration_seconds": 147795.0
+        },
+        {
+            "segment_id": 247,
+            "rows": 180,
+            "start": "2020-07-06T09:33:30",
+            "end": "2020-07-06T10:03:04",
+            "duration_seconds": 1774.0
+        },
+        {
+            "segment_id": 248,
+            "rows": 5728,
+            "start": "2020-07-06T15:26:55",
+            "end": "2020-07-07T07:13:03",
+            "duration_seconds": 56768.0
+        },
+        {
+            "segment_id": 249,
+            "rows": 90,
+            "start": "2020-07-07T11:06:14",
+            "end": "2020-07-07T11:20:56",
+            "duration_seconds": 882.0
+        },
+        {
+            "segment_id": 250,
+            "rows": 30,
+            "start": "2020-07-07T11:31:56",
+            "end": "2020-07-07T11:36:43",
+            "duration_seconds": 287.0
+        },
+        {
+            "segment_id": 251,
+            "rows": 479,
+            "start": "2020-07-07T11:40:24",
+            "end": "2020-07-07T12:59:23",
+            "duration_seconds": 4739.0
+        },
+        {
+            "segment_id": 252,
+            "rows": 450,
+            "start": "2020-07-07T13:11:38",
+            "end": "2020-07-07T14:25:51",
+            "duration_seconds": 4453.0
+        },
+        {
+            "segment_id": 253,
+            "rows": 330,
+            "start": "2020-07-07T14:30:28",
+            "end": "2020-07-07T15:24:51",
+            "duration_seconds": 3263.0
+        },
+        {
+            "segment_id": 254,
+            "rows": 2729,
+            "start": "2020-07-08T15:20:51",
+            "end": "2020-07-08T22:51:33",
+            "duration_seconds": 27042.0
+        },
+        {
+            "segment_id": 255,
+            "rows": 7650,
+            "start": "2020-07-08T22:57:39",
+            "end": "2020-07-09T20:01:18",
+            "duration_seconds": 75819.0
+        },
+        {
+            "segment_id": 256,
+            "rows": 419,
+            "start": "2020-07-09T23:19:22",
+            "end": "2020-07-10T00:28:25",
+            "duration_seconds": 4143.0
+        },
+        {
+            "segment_id": 257,
+            "rows": 6870,
+            "start": "2020-07-10T01:07:38",
+            "end": "2020-07-10T20:02:29",
+            "duration_seconds": 68091.0
+        },
+        {
+            "segment_id": 258,
+            "rows": 299,
+            "start": "2020-07-10T23:41:16",
+            "end": "2020-07-11T00:30:30",
+            "duration_seconds": 2954.0
+        },
+        {
+            "segment_id": 259,
+            "rows": 29,
+            "start": "2020-07-11T05:32:40",
+            "end": "2020-07-11T05:37:18",
+            "duration_seconds": 278.0
+        },
+        {
+            "segment_id": 260,
+            "rows": 5039,
+            "start": "2020-07-11T05:42:15",
+            "end": "2020-07-11T19:34:34",
+            "duration_seconds": 49939.0
+        },
+        {
+            "segment_id": 261,
+            "rows": 30,
+            "start": "2020-07-12T01:02:40",
+            "end": "2020-07-12T01:07:28",
+            "duration_seconds": 288.0
+        },
+        {
+            "segment_id": 262,
+            "rows": 5579,
+            "start": "2020-07-12T04:38:09",
+            "end": "2020-07-12T19:59:38",
+            "duration_seconds": 55289.0
+        },
+        {
+            "segment_id": 263,
+            "rows": 4138,
+            "start": "2020-07-13T01:35:36",
+            "end": "2020-07-13T12:59:05",
+            "duration_seconds": 41009.0
+        },
+        {
+            "segment_id": 264,
+            "rows": 299,
+            "start": "2020-07-13T14:44:15",
+            "end": "2020-07-13T15:33:28",
+            "duration_seconds": 2953.0
+        },
+        {
+            "segment_id": 265,
+            "rows": 2100,
+            "start": "2020-07-13T15:38:36",
+            "end": "2020-07-13T21:25:24",
+            "duration_seconds": 20808.0
+        },
+        {
+            "segment_id": 266,
+            "rows": 30,
+            "start": "2020-07-13T21:27:45",
+            "end": "2020-07-13T21:32:32",
+            "duration_seconds": 287.0
+        },
+        {
+            "segment_id": 267,
+            "rows": 3510,
+            "start": "2020-07-13T21:36:54",
+            "end": "2020-07-14T07:16:37",
+            "duration_seconds": 34783.0
+        },
+        {
+            "segment_id": 268,
+            "rows": 7229,
+            "start": "2020-07-14T21:28:05",
+            "end": "2020-07-15T17:22:20",
+            "duration_seconds": 71655.0
+        },
+        {
+            "segment_id": 269,
+            "rows": 2280,
+            "start": "2020-07-15T17:24:39",
+            "end": "2020-07-15T23:41:10",
+            "duration_seconds": 22591.0
+        },
+        {
+            "segment_id": 270,
+            "rows": 5669,
+            "start": "2020-07-15T23:48:15",
+            "end": "2020-07-16T15:24:52",
+            "duration_seconds": 56197.0
+        },
+        {
+            "segment_id": 271,
+            "rows": 120,
+            "start": "2020-07-16T15:32:35",
+            "end": "2020-07-16T15:52:14",
+            "duration_seconds": 1179.0
+        },
+        {
+            "segment_id": 272,
+            "rows": 3150,
+            "start": "2020-07-16T15:56:48",
+            "end": "2020-07-17T00:37:01",
+            "duration_seconds": 31213.0
+        },
+        {
+            "segment_id": 273,
+            "rows": 30,
+            "start": "2020-07-17T00:44:15",
+            "end": "2020-07-17T00:49:03",
+            "duration_seconds": 288.0
+        },
+        {
+            "segment_id": 274,
+            "rows": 30,
+            "start": "2020-07-17T00:53:50",
+            "end": "2020-07-17T00:58:39",
+            "duration_seconds": 289.0
+        },
+        {
+            "segment_id": 275,
+            "rows": 30,
+            "start": "2020-07-17T01:14:28",
+            "end": "2020-07-17T01:19:17",
+            "duration_seconds": 289.0
+        },
+        {
+            "segment_id": 276,
+            "rows": 270,
+            "start": "2020-07-17T04:36:13",
+            "end": "2020-07-17T05:20:41",
+            "duration_seconds": 2668.0
+        },
+        {
+            "segment_id": 277,
+            "rows": 3298,
+            "start": "2020-07-17T05:24:27",
+            "end": "2020-07-17T14:29:18",
+            "duration_seconds": 32691.0
+        },
+        {
+            "segment_id": 278,
+            "rows": 30,
+            "start": "2020-07-17T14:35:26",
+            "end": "2020-07-17T14:40:15",
+            "duration_seconds": 289.0
+        },
+        {
+            "segment_id": 279,
+            "rows": 7290,
+            "start": "2020-07-17T14:44:05",
+            "end": "2020-07-18T10:48:13",
+            "duration_seconds": 72248.0
+        },
+        {
+            "segment_id": 280,
+            "rows": 4980,
+            "start": "2020-07-18T10:51:42",
+            "end": "2020-07-19T00:34:10",
+            "duration_seconds": 49348.0
+        },
+        {
+            "segment_id": 281,
+            "rows": 3000,
+            "start": "2020-07-19T00:37:33",
+            "end": "2020-07-19T08:53:01",
+            "duration_seconds": 29728.0
+        },
+        {
+            "segment_id": 282,
+            "rows": 7260,
+            "start": "2020-07-19T08:56:26",
+            "end": "2020-07-20T04:55:40",
+            "duration_seconds": 71954.0
+        },
+        {
+            "segment_id": 283,
+            "rows": 2515,
+            "start": "2020-07-20T05:00:16",
+            "end": "2020-07-20T11:55:39",
+            "duration_seconds": 24923.0
+        },
+        {
+            "segment_id": 284,
+            "rows": 11857,
+            "start": "2020-07-20T11:56:00",
+            "end": "2020-07-21T22:03:16",
+            "duration_seconds": 122836.0
+        },
+        {
+            "segment_id": 285,
+            "rows": 5029,
+            "start": "2020-07-21T22:06:19",
+            "end": "2020-07-22T13:04:24",
+            "duration_seconds": 53885.0
+        },
+        {
+            "segment_id": 286,
+            "rows": 5420,
+            "start": "2020-07-22T13:04:51",
+            "end": "2020-07-23T04:00:18",
+            "duration_seconds": 53727.0
+        },
+        {
+            "segment_id": 287,
+            "rows": 5790,
+            "start": "2020-07-23T04:06:31",
+            "end": "2020-07-23T20:02:56",
+            "duration_seconds": 57385.0
+        },
+        {
+            "segment_id": 288,
+            "rows": 6899,
+            "start": "2020-07-24T01:00:31",
+            "end": "2020-07-24T20:00:06",
+            "duration_seconds": 68375.0
+        },
+        {
+            "segment_id": 289,
+            "rows": 30,
+            "start": "2020-07-25T00:07:08",
+            "end": "2020-07-25T00:11:55",
+            "duration_seconds": 287.0
+        },
+        {
+            "segment_id": 290,
+            "rows": 6089,
+            "start": "2020-07-25T02:45:19",
+            "end": "2020-07-25T19:31:05",
+            "duration_seconds": 60346.0
+        },
+        {
+            "segment_id": 291,
+            "rows": 60,
+            "start": "2020-07-26T01:17:39",
+            "end": "2020-07-26T01:27:24",
+            "duration_seconds": 585.0
+        },
+        {
+            "segment_id": 292,
+            "rows": 6179,
+            "start": "2020-07-26T04:40:01",
+            "end": "2020-07-26T21:40:34",
+            "duration_seconds": 61233.0
+        },
+        {
+            "segment_id": 293,
+            "rows": 180,
+            "start": "2020-07-26T21:45:41",
+            "end": "2020-07-26T22:15:15",
+            "duration_seconds": 1774.0
+        },
+        {
+            "segment_id": 294,
+            "rows": 29,
+            "start": "2020-07-26T23:08:14",
+            "end": "2020-07-26T23:12:51",
+            "duration_seconds": 277.0
+        },
+        {
+            "segment_id": 295,
+            "rows": 7349,
+            "start": "2020-07-27T03:36:37",
+            "end": "2020-07-27T23:50:33",
+            "duration_seconds": 72836.0
+        },
+        {
+            "segment_id": 296,
+            "rows": 210,
+            "start": "2020-07-28T00:37:08",
+            "end": "2020-07-28T01:11:40",
+            "duration_seconds": 2072.0
+        },
+        {
+            "segment_id": 297,
+            "rows": 6210,
+            "start": "2020-07-28T03:16:14",
+            "end": "2020-07-28T20:22:03",
+            "duration_seconds": 61549.0
+        },
+        {
+            "segment_id": 298,
+            "rows": 299,
+            "start": "2020-07-28T22:55:48",
+            "end": "2020-07-28T23:45:02",
+            "duration_seconds": 2954.0
+        },
+        {
+            "segment_id": 299,
+            "rows": 989,
+            "start": "2020-07-28T23:49:04",
+            "end": "2020-07-29T02:32:27",
+            "duration_seconds": 9803.0
+        },
+        {
+            "segment_id": 300,
+            "rows": 13948,
+            "start": "2020-07-29T05:03:41",
+            "end": "2020-07-30T19:27:53",
+            "duration_seconds": 138252.0
+        },
+        {
+            "segment_id": 301,
+            "rows": 120,
+            "start": "2020-07-30T19:39:17",
+            "end": "2020-07-30T19:58:57",
+            "duration_seconds": 1180.0
+        },
+        {
+            "segment_id": 302,
+            "rows": 89,
+            "start": "2020-07-30T23:27:10",
+            "end": "2020-07-30T23:41:43",
+            "duration_seconds": 873.0
+        },
+        {
+            "segment_id": 303,
+            "rows": 569,
+            "start": "2020-07-31T00:35:15",
+            "end": "2020-07-31T02:09:04",
+            "duration_seconds": 5629.0
+        },
+        {
+            "segment_id": 304,
+            "rows": 6899,
+            "start": "2020-07-31T05:57:50",
+            "end": "2020-08-01T00:57:32",
+            "duration_seconds": 68382.0
+        },
+        {
+            "segment_id": 305,
+            "rows": 400,
+            "start": "2020-08-01T01:02:35",
+            "end": "2020-08-01T02:08:39",
+            "duration_seconds": 3964.0
+        },
+        {
+            "segment_id": 306,
+            "rows": 15408,
+            "start": "2020-08-01T02:09:01",
+            "end": "2020-08-02T20:34:30",
+            "duration_seconds": 152729.0
+        },
+        {
+            "segment_id": 307,
+            "rows": 509,
+            "start": "2020-08-03T09:01:16",
+            "end": "2020-08-03T10:25:10",
+            "duration_seconds": 5034.0
+        },
+        {
+            "segment_id": 308,
+            "rows": 90,
+            "start": "2020-08-03T13:39:10",
+            "end": "2020-08-03T13:53:52",
+            "duration_seconds": 882.0
+        },
+        {
+            "segment_id": 309,
+            "rows": 6148,
+            "start": "2020-08-03T14:47:03",
+            "end": "2020-08-04T07:42:28",
+            "duration_seconds": 60925.0
+        },
+        {
+            "segment_id": 310,
+            "rows": 8819,
+            "start": "2020-08-05T08:23:01",
+            "end": "2020-08-06T08:39:47",
+            "duration_seconds": 87406.0
+        },
+        {
+            "segment_id": 311,
+            "rows": 12120,
+            "start": "2020-08-06T08:50:22",
+            "end": "2020-08-07T18:12:27",
+            "duration_seconds": 120125.0
+        },
+        {
+            "segment_id": 312,
+            "rows": 4916,
+            "start": "2020-08-07T18:14:11",
+            "end": "2020-08-08T07:46:13",
+            "duration_seconds": 48722.0
+        },
+        {
+            "segment_id": 313,
+            "rows": 5710,
+            "start": "2020-08-08T09:59:41",
+            "end": "2020-08-09T01:42:54",
+            "duration_seconds": 56593.0
+        },
+        {
+            "segment_id": 314,
+            "rows": 30,
+            "start": "2020-08-09T02:58:10",
+            "end": "2020-08-09T03:02:58",
+            "duration_seconds": 288.0
+        },
+        {
+            "segment_id": 315,
+            "rows": 17159,
+            "start": "2020-08-09T04:37:52",
+            "end": "2020-08-11T03:52:36",
+            "duration_seconds": 170084.0
+        },
+        {
+            "segment_id": 316,
+            "rows": 2957,
+            "start": "2020-08-11T03:58:32",
+            "end": "2020-08-11T12:06:57",
+            "duration_seconds": 29305.0
+        },
+        {
+            "segment_id": 317,
+            "rows": 605,
+            "start": "2020-08-11T12:38:03",
+            "end": "2020-08-11T14:17:50",
+            "duration_seconds": 5987.0
+        },
+        {
+            "segment_id": 318,
+            "rows": 2152,
+            "start": "2020-08-11T14:18:11",
+            "end": "2020-08-11T20:13:31",
+            "duration_seconds": 21320.0
+        },
+        {
+            "segment_id": 319,
+            "rows": 10289,
+            "start": "2020-08-12T00:33:54",
+            "end": "2020-08-13T04:53:33",
+            "duration_seconds": 101979.0
+        },
+        {
+            "segment_id": 320,
+            "rows": 11249,
+            "start": "2020-08-13T05:00:04",
+            "end": "2020-08-14T11:58:34",
+            "duration_seconds": 111510.0
+        },
+        {
+            "segment_id": 321,
+            "rows": 2850,
+            "start": "2020-08-14T12:00:26",
+            "end": "2020-08-14T19:51:06",
+            "duration_seconds": 28240.0
+        },
+        {
+            "segment_id": 322,
+            "rows": 269,
+            "start": "2020-08-15T00:24:14",
+            "end": "2020-08-15T01:08:31",
+            "duration_seconds": 2657.0
+        },
+        {
+            "segment_id": 323,
+            "rows": 6599,
+            "start": "2020-08-15T01:20:37",
+            "end": "2020-08-15T19:30:42",
+            "duration_seconds": 65405.0
+        },
+        {
+            "segment_id": 324,
+            "rows": 6209,
+            "start": "2020-08-16T02:51:25",
+            "end": "2020-08-16T19:57:00",
+            "duration_seconds": 61535.0
+        },
+        {
+            "segment_id": 325,
+            "rows": 6029,
+            "start": "2020-08-17T01:35:15",
+            "end": "2020-08-17T18:11:09",
+            "duration_seconds": 59754.0
+        },
+        {
+            "segment_id": 326,
+            "rows": 2280,
+            "start": "2020-08-17T18:15:13",
+            "end": "2020-08-18T00:31:43",
+            "duration_seconds": 22590.0
+        },
+        {
+            "segment_id": 327,
+            "rows": 330,
+            "start": "2020-08-18T00:35:08",
+            "end": "2020-08-18T01:29:30",
+            "duration_seconds": 3262.0
+        },
+        {
+            "segment_id": 328,
+            "rows": 4049,
+            "start": "2020-08-18T01:49:06",
+            "end": "2020-08-18T12:57:56",
+            "duration_seconds": 40130.0
+        },
+        {
+            "segment_id": 329,
+            "rows": 270,
+            "start": "2020-08-18T13:00:05",
+            "end": "2020-08-18T13:44:31",
+            "duration_seconds": 2666.0
+        },
+        {
+            "segment_id": 330,
+            "rows": 1618,
+            "start": "2020-08-18T14:43:56",
+            "end": "2020-08-18T19:11:05",
+            "duration_seconds": 16029.0
+        },
+        {
+            "segment_id": 331,
+            "rows": 7711,
+            "start": "2020-08-18T19:11:28",
+            "end": "2020-08-19T16:25:10",
+            "duration_seconds": 76422.0
+        },
+        {
+            "segment_id": 332,
+            "rows": 1230,
+            "start": "2020-08-19T16:30:18",
+            "end": "2020-08-19T19:53:18",
+            "duration_seconds": 12180.0
+        },
+        {
+            "segment_id": 333,
+            "rows": 240,
+            "start": "2020-08-19T23:27:18",
+            "end": "2020-08-20T00:06:48",
+            "duration_seconds": 2370.0
+        },
+        {
+            "segment_id": 334,
+            "rows": 5190,
+            "start": "2020-08-20T05:44:43",
+            "end": "2020-08-20T20:01:58",
+            "duration_seconds": 51435.0
+        },
+        {
+            "segment_id": 335,
+            "rows": 510,
+            "start": "2020-08-20T20:44:13",
+            "end": "2020-08-20T22:08:18",
+            "duration_seconds": 5045.0
+        },
+        {
+            "segment_id": 336,
+            "rows": 7380,
+            "start": "2020-08-21T03:35:14",
+            "end": "2020-08-21T23:54:13",
+            "duration_seconds": 73139.0
+        },
+        {
+            "segment_id": 337,
+            "rows": 6780,
+            "start": "2020-08-22T00:31:49",
+            "end": "2020-08-22T19:11:44",
+            "duration_seconds": 67195.0
+        },
+        {
+            "segment_id": 338,
+            "rows": 10530,
+            "start": "2020-08-23T18:51:01",
+            "end": "2020-08-24T23:50:34",
+            "duration_seconds": 104373.0
+        },
+        {
+            "segment_id": 339,
+            "rows": 30,
+            "start": "2020-08-25T00:51:11",
+            "end": "2020-08-25T00:55:59",
+            "duration_seconds": 288.0
+        },
+        {
+            "segment_id": 340,
+            "rows": 6630,
+            "start": "2020-08-25T01:33:14",
+            "end": "2020-08-25T19:48:24",
+            "duration_seconds": 65710.0
+        },
+        {
+            "segment_id": 341,
+            "rows": 60,
+            "start": "2020-08-26T00:57:44",
+            "end": "2020-08-26T01:07:29",
+            "duration_seconds": 585.0
+        },
+        {
+            "segment_id": 342,
+            "rows": 15150,
+            "start": "2020-08-26T02:18:51",
+            "end": "2020-08-27T20:01:47",
+            "duration_seconds": 150176.0
+        },
+        {
+            "segment_id": 343,
+            "rows": 60,
+            "start": "2020-08-27T23:11:29",
+            "end": "2020-08-27T23:21:14",
+            "duration_seconds": 585.0
+        },
+        {
+            "segment_id": 344,
+            "rows": 8190,
+            "start": "2020-08-28T01:11:39",
+            "end": "2020-08-28T23:44:36",
+            "duration_seconds": 81177.0
+        },
+        {
+            "segment_id": 345,
+            "rows": 270,
+            "start": "2020-08-29T00:23:50",
+            "end": "2020-08-29T01:08:17",
+            "duration_seconds": 2667.0
+        },
+        {
+            "segment_id": 346,
+            "rows": 60,
+            "start": "2020-08-29T04:55:08",
+            "end": "2020-08-29T05:04:52",
+            "duration_seconds": 584.0
+        },
+        {
+            "segment_id": 347,
+            "rows": 7050,
+            "start": "2020-08-29T05:16:30",
+            "end": "2020-08-30T00:41:00",
+            "duration_seconds": 69870.0
+        },
+        {
+            "segment_id": 348,
+            "rows": 7290,
+            "start": "2020-08-30T04:26:10",
+            "end": "2020-08-31T00:30:23",
+            "duration_seconds": 72253.0
+        },
+        {
+            "segment_id": 349,
+            "rows": 1740,
+            "start": "2020-08-31T01:49:32",
+            "end": "2020-08-31T06:36:50",
+            "duration_seconds": 17238.0
+        },
+        {
+            "segment_id": 350,
+            "rows": 4920,
+            "start": "2020-08-31T06:42:31",
+            "end": "2020-08-31T20:15:10",
+            "duration_seconds": 48759.0
+        },
+        {
+            "segment_id": 351,
+            "rows": 30,
+            "start": "2020-09-01T00:37:33",
+            "end": "2020-09-01T00:42:20",
+            "duration_seconds": 287.0
+        },
+        {
+            "segment_id": 352,
+            "rows": 500,
+            "start": "2020-09-01T02:37:24",
+            "end": "2020-09-01T03:59:50",
+            "duration_seconds": 4946.0
+        }
+    ]
+}

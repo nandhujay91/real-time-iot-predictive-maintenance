@@ -1,0 +1,1354 @@
+{
+    "dataset": "data\\processed\\metropt3_cleaned.csv",
+    "total_rows": 1516948,
+    "sensor_columns_analyzed": [
+        "TP2",
+        "TP3",
+        "H1",
+        "DV_pressure",
+        "Reservoirs",
+        "Oil_temperature",
+        "Motor_current",
+        "COMP",
+        "DV_eletric",
+        "Towers",
+        "MPG",
+        "LPS",
+        "Pressure_switch",
+        "Oil_level",
+        "Caudal_impulses"
+    ],
+    "sensor_count": 15,
+    "strong_correlation_threshold": 0.7,
+    "pearson_correlation_matrix": {
+        "TP2": {
+            "TP2": 1.0,
+            "TP3": -0.011160555113017442,
+            "H1": -0.9612688664809516,
+            "DV_pressure": 0.41502543281046844,
+            "Reservoirs": -0.012402913892305661,
+            "Oil_temperature": 0.2507097444463205,
+            "Motor_current": 0.6974799869525453,
+            "COMP": -0.9555208082807904,
+            "DV_eletric": 0.9473962481728759,
+            "Towers": -0.6164053242127283,
+            "MPG": -0.941249949636361,
+            "LPS": 0.05765099903820489,
+            "Pressure_switch": -0.06953154534951891,
+            "Oil_level": 0.013033427617436682,
+            "Caudal_impulses": -0.010396886604433851
+        },
+        "TP3": {
+            "TP2": -0.011160555113017442,
+            "TP3": 1.0,
+            "H1": 0.22486692391802504,
+            "DV_pressure": -0.15307356522824886,
+            "Reservoirs": 0.9999933936786731,
+            "Oil_temperature": 0.40161626000991596,
+            "Motor_current": 0.413756309937498,
+            "COMP": 0.10329497344350608,
+            "DV_eletric": -0.0784277856278251,
+            "Towers": 0.06493738981935618,
+            "MPG": 0.08834323218237393,
+            "LPS": -0.3245555487682615,
+            "Pressure_switch": 0.025239703195468536,
+            "Oil_level": -0.032829280751260355,
+            "Caudal_impulses": -0.053179030955213646
+        },
+        "H1": {
+            "TP2": -0.9612688664809516,
+            "TP3": 0.22486692391802504,
+            "H1": 1.0,
+            "DV_pressure": -0.42551261672980645,
+            "Reservoirs": 0.22603726110558187,
+            "Oil_temperature": -0.16181011523929661,
+            "Motor_current": -0.6001783427162147,
+            "COMP": 0.9714185863963491,
+            "DV_eletric": -0.9586629634571514,
+            "Towers": 0.6289640017751887,
+            "MPG": 0.954307134982748,
+            "LPS": -0.13317802241485904,
+            "Pressure_switch": 0.06476873783472883,
+            "Oil_level": -0.020690692603035087,
+            "Caudal_impulses": -0.001900092882070773
+        },
+        "DV_pressure": {
+            "TP2": 0.41502543281046844,
+            "TP3": -0.15307356522824886,
+            "H1": -0.42551261672980645,
+            "DV_pressure": 1.0,
+            "Reservoirs": -0.15307955386884028,
+            "Oil_temperature": 0.33969724632183224,
+            "Motor_current": 0.30216036345807584,
+            "COMP": -0.4239917633412608,
+            "DV_eletric": 0.42781300071321815,
+            "Towers": -0.2852555956725297,
+            "MPG": -0.41728400046472086,
+            "LPS": 0.011927599285518606,
+            "Pressure_switch": -0.08828456384542661,
+            "Oil_level": 0.05851950286223544,
+            "Caudal_impulses": 0.042387915013077336
+        },
+        "Reservoirs": {
+            "TP2": -0.012402913892305661,
+            "TP3": 0.9999933936786731,
+            "H1": 0.22603726110558187,
+            "DV_pressure": -0.15307955386884028,
+            "Reservoirs": 1.0,
+            "Oil_temperature": 0.4016473969497379,
+            "Motor_current": 0.4126913564239166,
+            "COMP": 0.1045086164886796,
+            "DV_eletric": -0.07964004552176036,
+            "Towers": 0.06572885906647391,
+            "MPG": 0.0895549634312633,
+            "LPS": -0.32523526169193867,
+            "Pressure_switch": 0.025352231136330443,
+            "Oil_level": -0.03283247909363896,
+            "Caudal_impulses": -0.052299684008978074
+        },
+        "Oil_temperature": {
+            "TP2": 0.2507097444463205,
+            "TP3": 0.40161626000991596,
+            "H1": -0.16181011523929661,
+            "DV_pressure": 0.33969724632183224,
+            "Reservoirs": 0.4016473969497379,
+            "Oil_temperature": 1.0,
+            "Motor_current": 0.5287390341828087,
+            "COMP": -0.23367709565484715,
+            "DV_eletric": 0.24167759551533996,
+            "Towers": -0.15453096602296826,
+            "MPG": -0.23915439383403508,
+            "LPS": -0.05798858608445696,
+            "Pressure_switch": -0.019559861504657206,
+            "Oil_level": -0.14523917581575868,
+            "Caudal_impulses": -0.0681198614515542
+        },
+        "Motor_current": {
+            "TP2": 0.6974799869525453,
+            "TP3": 0.413756309937498,
+            "H1": -0.6001783427162147,
+            "DV_pressure": 0.30216036345807584,
+            "Reservoirs": 0.4126913564239166,
+            "Oil_temperature": 0.5287390341828087,
+            "Motor_current": 1.0,
+            "COMP": -0.6813259003735411,
+            "DV_eletric": 0.6898283151991266,
+            "Towers": -0.4394212359402057,
+            "MPG": -0.6835434744834893,
+            "LPS": 0.05366386550308916,
+            "Pressure_switch": -0.047002766735948213,
+            "Oil_level": -0.03279280408044515,
+            "Caudal_impulses": -0.05114483296515016
+        },
+        "COMP": {
+            "TP2": -0.9555208082807904,
+            "TP3": 0.10329497344350608,
+            "H1": 0.9714185863963491,
+            "DV_pressure": -0.4239917633412608,
+            "Reservoirs": 0.1045086164886796,
+            "Oil_temperature": -0.23367709565484715,
+            "Motor_current": -0.6813259003735411,
+            "COMP": 1.0,
+            "DV_eletric": -0.9593065447312922,
+            "Towers": 0.6688035573919164,
+            "MPG": 0.984554992140799,
+            "LPS": -0.1327268518355249,
+            "Pressure_switch": 0.18316028717804228,
+            "Oil_level": 0.01797400806995762,
+            "Caudal_impulses": 0.05072509629695118
+        },
+        "DV_eletric": {
+            "TP2": 0.9473962481728759,
+            "TP3": -0.0784277856278251,
+            "H1": -0.9586629634571514,
+            "DV_pressure": 0.42781300071321815,
+            "Reservoirs": -0.07964004552176036,
+            "Oil_temperature": 0.24167759551533996,
+            "Motor_current": 0.6898283151991266,
+            "COMP": -0.9593065447312922,
+            "DV_eletric": 1.0,
+            "Towers": -0.607211360587492,
+            "MPG": -0.9756408767145128,
+            "LPS": 0.13392236826287204,
+            "Pressure_switch": 0.01428925196826544,
+            "Oil_level": 0.0024782651585284108,
+            "Caudal_impulses": -0.025202001893367635
+        },
+        "Towers": {
+            "TP2": -0.6164053242127283,
+            "TP3": 0.06493738981935618,
+            "H1": 0.6289640017751887,
+            "DV_pressure": -0.2852555956725297,
+            "Reservoirs": 0.06572885906647391,
+            "Oil_temperature": -0.15453096602296826,
+            "Motor_current": -0.4394212359402057,
+            "COMP": 0.6688035573919164,
+            "DV_eletric": -0.607211360587492,
+            "Towers": 1.0,
+            "MPG": 0.6584738811917383,
+            "LPS": -0.0924522070270521,
+            "Pressure_switch": 0.262536264687128,
+            "Oil_level": 0.056029094890598416,
+            "Caudal_impulses": 0.08721401315066597
+        },
+        "MPG": {
+            "TP2": -0.941249949636361,
+            "TP3": 0.08834323218237393,
+            "H1": 0.954307134982748,
+            "DV_pressure": -0.41728400046472086,
+            "Reservoirs": 0.0895549634312633,
+            "Oil_temperature": -0.23915439383403508,
+            "Motor_current": -0.6835434744834893,
+            "COMP": 0.984554992140799,
+            "DV_eletric": -0.9756408767145128,
+            "Towers": 0.6584738811917383,
+            "MPG": 1.0,
+            "LPS": -0.13067688456578316,
+            "Pressure_switch": 0.1802497695430844,
+            "Oil_level": 0.05303221345024011,
+            "Caudal_impulses": 0.09449669865831226
+        },
+        "LPS": {
+            "TP2": 0.05765099903820489,
+            "TP3": -0.3245555487682615,
+            "H1": -0.13317802241485904,
+            "DV_pressure": 0.011927599285518606,
+            "Reservoirs": -0.32523526169193867,
+            "Oil_temperature": -0.05798858608445696,
+            "Motor_current": 0.05366386550308916,
+            "COMP": -0.1327268518355249,
+            "DV_eletric": 0.13392236826287204,
+            "Towers": -0.0924522070270521,
+            "MPG": -0.13067688456578316,
+            "LPS": 1.0,
+            "Pressure_switch": 0.00372866603497394,
+            "Oil_level": 0.01646473084653598,
+            "Caudal_impulses": 0.015176322780418887
+        },
+        "Pressure_switch": {
+            "TP2": -0.06953154534951891,
+            "TP3": 0.025239703195468536,
+            "H1": 0.06476873783472883,
+            "DV_pressure": -0.08828456384542661,
+            "Reservoirs": 0.025352231136330443,
+            "Oil_temperature": -0.019559861504657206,
+            "Motor_current": -0.047002766735948213,
+            "COMP": 0.18316028717804228,
+            "DV_eletric": 0.01428925196826544,
+            "Towers": 0.262536264687128,
+            "MPG": 0.1802497695430844,
+            "LPS": 0.00372866603497394,
+            "Pressure_switch": 1.0,
+            "Oil_level": 0.2238124021322705,
+            "Caudal_impulses": 0.29125274128037254
+        },
+        "Oil_level": {
+            "TP2": 0.013033427617436682,
+            "TP3": -0.032829280751260355,
+            "H1": -0.020690692603035087,
+            "DV_pressure": 0.05851950286223544,
+            "Reservoirs": -0.03283247909363896,
+            "Oil_temperature": -0.14523917581575868,
+            "Motor_current": -0.03279280408044515,
+            "COMP": 0.01797400806995762,
+            "DV_eletric": 0.0024782651585284108,
+            "Towers": 0.056029094890598416,
+            "MPG": 0.05303221345024011,
+            "LPS": 0.01646473084653598,
+            "Pressure_switch": 0.2238124021322705,
+            "Oil_level": 1.0,
+            "Caudal_impulses": 0.07025928106037721
+        },
+        "Caudal_impulses": {
+            "TP2": -0.010396886604433851,
+            "TP3": -0.053179030955213646,
+            "H1": -0.001900092882070773,
+            "DV_pressure": 0.042387915013077336,
+            "Reservoirs": -0.052299684008978074,
+            "Oil_temperature": -0.0681198614515542,
+            "Motor_current": -0.05114483296515016,
+            "COMP": 0.05072509629695118,
+            "DV_eletric": -0.025202001893367635,
+            "Towers": 0.08721401315066597,
+            "MPG": 0.09449669865831226,
+            "LPS": 0.015176322780418887,
+            "Pressure_switch": 0.29125274128037254,
+            "Oil_level": 0.07025928106037721,
+            "Caudal_impulses": 1.0
+        }
+    },
+    "spearman_correlation_matrix": {
+        "TP2": {
+            "TP2": 1.0,
+            "TP3": 0.004374183170287763,
+            "H1": -0.39069916803360144,
+            "DV_pressure": 0.5503808189949441,
+            "Reservoirs": 0.004138149913359737,
+            "Oil_temperature": 0.3572513402846087,
+            "Motor_current": 0.35796271730633833,
+            "COMP": -0.6262280652950651,
+            "DV_eletric": 0.61226253852967,
+            "Towers": -0.40461107073658453,
+            "MPG": -0.6074257369913069,
+            "LPS": 0.05433704950174647,
+            "Pressure_switch": -0.047225783968868736,
+            "Oil_level": -0.05955030585118099,
+            "Caudal_impulses": 0.013317217074451482
+        },
+        "TP3": {
+            "TP2": 0.004374183170287763,
+            "TP3": 1.0,
+            "H1": 0.7279161999713203,
+            "DV_pressure": -0.05844070269074427,
+            "Reservoirs": 0.9999922724731748,
+            "Oil_temperature": 0.43345268909545853,
+            "Motor_current": 0.4531061412292151,
+            "COMP": 0.07364279246860592,
+            "DV_eletric": -0.04604781955955078,
+            "Towers": 0.044186604588504354,
+            "MPG": 0.05826858974397076,
+            "LPS": -0.10108747711544211,
+            "Pressure_switch": 0.03373892092288856,
+            "Oil_level": -0.028983331943043127,
+            "Caudal_impulses": -0.05281026483714705
+        },
+        "H1": {
+            "TP2": -0.39069916803360144,
+            "TP3": 0.7279161999713203,
+            "H1": 1.0,
+            "DV_pressure": -0.14946379894784853,
+            "Reservoirs": 0.7286726023034737,
+            "Oil_temperature": 0.25325525367714835,
+            "Motor_current": 0.007653184134126598,
+            "COMP": 0.6296793036345201,
+            "DV_eletric": -0.6035314237230812,
+            "Towers": 0.41060085558474907,
+            "MPG": 0.6075541464835229,
+            "LPS": -0.08007987877661224,
+            "Pressure_switch": 0.06412330023854154,
+            "Oil_level": -0.026294815695214073,
+            "Caudal_impulses": -0.032863640371176034
+        },
+        "DV_pressure": {
+            "TP2": 0.5503808189949441,
+            "TP3": -0.05844070269074427,
+            "H1": -0.14946379894784853,
+            "DV_pressure": 1.0,
+            "Reservoirs": -0.05727510320089461,
+            "Oil_temperature": 0.4378655652024712,
+            "Motor_current": 0.024378832809408415,
+            "COMP": -0.2579319070596019,
+            "DV_eletric": 0.2424626964465939,
+            "Towers": -0.1545503160981709,
+            "MPG": -0.24570062699691578,
+            "LPS": 0.01709057525568825,
+            "Pressure_switch": -0.05048257362746716,
+            "Oil_level": -0.12386775629084076,
+            "Caudal_impulses": 0.23073820185685862
+        },
+        "Reservoirs": {
+            "TP2": 0.004138149913359737,
+            "TP3": 0.9999922724731748,
+            "H1": 0.7286726023034737,
+            "DV_pressure": -0.05727510320089461,
+            "Reservoirs": 1.0,
+            "Oil_temperature": 0.4336400490880371,
+            "Motor_current": 0.4520280429217494,
+            "COMP": 0.0747643179271767,
+            "DV_eletric": -0.047153245579002266,
+            "Towers": 0.04490117462708855,
+            "MPG": 0.05937486812753544,
+            "LPS": -0.10108778004124838,
+            "Pressure_switch": 0.03383316914251098,
+            "Oil_level": -0.02901317462594537,
+            "Caudal_impulses": -0.05191848309505348
+        },
+        "Oil_temperature": {
+            "TP2": 0.3572513402846087,
+            "TP3": 0.43345268909545853,
+            "H1": 0.25325525367714835,
+            "DV_pressure": 0.4378655652024712,
+            "Reservoirs": 0.4336400490880371,
+            "Oil_temperature": 1.0,
+            "Motor_current": 0.49366948703693775,
+            "COMP": -0.21479955370838774,
+            "DV_eletric": 0.22164447751774446,
+            "Towers": -0.14125847231817343,
+            "MPG": -0.22065514076754,
+            "LPS": -0.02593804259609918,
+            "Pressure_switch": -0.02405708842190077,
+            "Oil_level": -0.16087696587091976,
+            "Caudal_impulses": -0.078311422900239
+        },
+        "Motor_current": {
+            "TP2": 0.35796271730633833,
+            "TP3": 0.4531061412292151,
+            "H1": 0.007653184134126598,
+            "DV_pressure": 0.024378832809408415,
+            "Reservoirs": 0.4520280429217494,
+            "Oil_temperature": 0.49366948703693775,
+            "Motor_current": 1.0,
+            "COMP": -0.6148877282521401,
+            "DV_eletric": 0.6260866647022362,
+            "Towers": -0.39703081086356773,
+            "MPG": -0.6199545121704123,
+            "LPS": 0.03754316960875797,
+            "Pressure_switch": -0.04278570530980384,
+            "Oil_level": -0.04766276252018945,
+            "Caudal_impulses": -0.048759241743032256
+        },
+        "COMP": {
+            "TP2": -0.6262280652950651,
+            "TP3": 0.07364279246860592,
+            "H1": 0.6296793036345201,
+            "DV_pressure": -0.2579319070596019,
+            "Reservoirs": 0.0747643179271767,
+            "Oil_temperature": -0.21479955370838774,
+            "Motor_current": -0.6148877282521401,
+            "COMP": 1.0,
+            "DV_eletric": -0.959306544720685,
+            "Towers": 0.668803557400246,
+            "MPG": 0.9845549921408301,
+            "LPS": -0.13272685183591015,
+            "Pressure_switch": 0.18316028717859634,
+            "Oil_level": 0.017974008069982908,
+            "Caudal_impulses": 0.05072509629773627
+        },
+        "DV_eletric": {
+            "TP2": 0.61226253852967,
+            "TP3": -0.04604781955955078,
+            "H1": -0.6035314237230812,
+            "DV_pressure": 0.2424626964465939,
+            "Reservoirs": -0.047153245579002266,
+            "Oil_temperature": 0.22164447751774446,
+            "Motor_current": 0.6260866647022362,
+            "COMP": -0.959306544720685,
+            "DV_eletric": 1.0,
+            "Towers": -0.6072113605768518,
+            "MPG": -0.9756408767420364,
+            "LPS": 0.13392236826136175,
+            "Pressure_switch": 0.01428925196808421,
+            "Oil_level": 0.00247826515849232,
+            "Caudal_impulses": -0.025202001893393368
+        },
+        "Towers": {
+            "TP2": -0.40461107073658453,
+            "TP3": 0.044186604588504354,
+            "H1": 0.41060085558474907,
+            "DV_pressure": -0.1545503160981709,
+            "Reservoirs": 0.04490117462708855,
+            "Oil_temperature": -0.14125847231817343,
+            "Motor_current": -0.39703081086356773,
+            "COMP": 0.668803557400246,
+            "DV_eletric": -0.6072113605768518,
+            "Towers": 1.0,
+            "MPG": 0.6584738812001257,
+            "LPS": -0.09245220702790777,
+            "Pressure_switch": 0.2625362646895736,
+            "Oil_level": 0.056029094892449366,
+            "Caudal_impulses": 0.08721401315254758
+        },
+        "MPG": {
+            "TP2": -0.6074257369913069,
+            "TP3": 0.05826858974397076,
+            "H1": 0.6075541464835229,
+            "DV_pressure": -0.24570062699691578,
+            "Reservoirs": 0.05937486812753544,
+            "Oil_temperature": -0.22065514076754,
+            "Motor_current": -0.6199545121704123,
+            "COMP": 0.9845549921408301,
+            "DV_eletric": -0.9756408767420364,
+            "Towers": 0.6584738812001257,
+            "MPG": 1.0,
+            "LPS": -0.1306768845661861,
+            "Pressure_switch": 0.1802497695436646,
+            "Oil_level": 0.05303221345030501,
+            "Caudal_impulses": 0.09449669865977497
+        },
+        "LPS": {
+            "TP2": 0.05433704950174647,
+            "TP3": -0.10108747711544211,
+            "H1": -0.08007987877661224,
+            "DV_pressure": 0.01709057525568825,
+            "Reservoirs": -0.10108778004124838,
+            "Oil_temperature": -0.02593804259609918,
+            "Motor_current": 0.03754316960875797,
+            "COMP": -0.13272685183591015,
+            "DV_eletric": 0.13392236826136175,
+            "Towers": -0.09245220702790777,
+            "MPG": -0.1306768845661861,
+            "LPS": 1.0,
+            "Pressure_switch": 0.003728666034968405,
+            "Oil_level": 0.016464730846504825,
+            "Caudal_impulses": 0.015176322780608306
+        },
+        "Pressure_switch": {
+            "TP2": -0.047225783968868736,
+            "TP3": 0.03373892092288856,
+            "H1": 0.06412330023854154,
+            "DV_pressure": -0.05048257362746716,
+            "Reservoirs": 0.03383316914251098,
+            "Oil_temperature": -0.02405708842190077,
+            "Motor_current": -0.04278570530980384,
+            "COMP": 0.18316028717859634,
+            "DV_eletric": 0.01428925196808421,
+            "Towers": 0.2625362646895736,
+            "MPG": 0.1802497695436646,
+            "LPS": 0.003728666034968405,
+            "Pressure_switch": 1.0,
+            "Oil_level": 0.22381240212170672,
+            "Caudal_impulses": 0.29125274128396084
+        },
+        "Oil_level": {
+            "TP2": -0.05955030585118099,
+            "TP3": -0.028983331943043127,
+            "H1": -0.026294815695214073,
+            "DV_pressure": -0.12386775629084076,
+            "Reservoirs": -0.02901317462594537,
+            "Oil_temperature": -0.16087696587091976,
+            "Motor_current": -0.04766276252018945,
+            "COMP": 0.017974008069982908,
+            "DV_eletric": 0.00247826515849232,
+            "Towers": 0.056029094892449366,
+            "MPG": 0.05303221345030501,
+            "LPS": 0.016464730846504825,
+            "Pressure_switch": 0.22381240212170672,
+            "Oil_level": 1.0,
+            "Caudal_impulses": 0.07025928105768064
+        },
+        "Caudal_impulses": {
+            "TP2": 0.013317217074451482,
+            "TP3": -0.05281026483714705,
+            "H1": -0.032863640371176034,
+            "DV_pressure": 0.23073820185685862,
+            "Reservoirs": -0.05191848309505348,
+            "Oil_temperature": -0.078311422900239,
+            "Motor_current": -0.048759241743032256,
+            "COMP": 0.05072509629773627,
+            "DV_eletric": -0.025202001893393368,
+            "Towers": 0.08721401315254758,
+            "MPG": 0.09449669865977497,
+            "LPS": 0.015176322780608306,
+            "Pressure_switch": 0.29125274128396084,
+            "Oil_level": 0.07025928105768064,
+            "Caudal_impulses": 1.0
+        }
+    },
+    "total_correlation_pairs": 105,
+    "strong_correlations": [
+        {
+            "sensor_a": "TP3",
+            "sensor_b": "Reservoirs",
+            "pearson_correlation": 0.9999933936786731,
+            "spearman_correlation": 0.9999922724731748,
+            "absolute_pearson_correlation": 0.9999933936786731
+        },
+        {
+            "sensor_a": "COMP",
+            "sensor_b": "MPG",
+            "pearson_correlation": 0.984554992140799,
+            "spearman_correlation": 0.9845549921408301,
+            "absolute_pearson_correlation": 0.984554992140799
+        },
+        {
+            "sensor_a": "DV_eletric",
+            "sensor_b": "MPG",
+            "pearson_correlation": -0.9756408767145128,
+            "spearman_correlation": -0.9756408767420364,
+            "absolute_pearson_correlation": 0.9756408767145128
+        },
+        {
+            "sensor_a": "H1",
+            "sensor_b": "COMP",
+            "pearson_correlation": 0.9714185863963491,
+            "spearman_correlation": 0.6296793036345201,
+            "absolute_pearson_correlation": 0.9714185863963491
+        },
+        {
+            "sensor_a": "TP2",
+            "sensor_b": "H1",
+            "pearson_correlation": -0.9612688664809516,
+            "spearman_correlation": -0.39069916803360144,
+            "absolute_pearson_correlation": 0.9612688664809516
+        },
+        {
+            "sensor_a": "COMP",
+            "sensor_b": "DV_eletric",
+            "pearson_correlation": -0.9593065447312922,
+            "spearman_correlation": -0.959306544720685,
+            "absolute_pearson_correlation": 0.9593065447312922
+        },
+        {
+            "sensor_a": "H1",
+            "sensor_b": "DV_eletric",
+            "pearson_correlation": -0.9586629634571514,
+            "spearman_correlation": -0.6035314237230812,
+            "absolute_pearson_correlation": 0.9586629634571514
+        },
+        {
+            "sensor_a": "TP2",
+            "sensor_b": "COMP",
+            "pearson_correlation": -0.9555208082807904,
+            "spearman_correlation": -0.6262280652950651,
+            "absolute_pearson_correlation": 0.9555208082807904
+        },
+        {
+            "sensor_a": "H1",
+            "sensor_b": "MPG",
+            "pearson_correlation": 0.954307134982748,
+            "spearman_correlation": 0.6075541464835229,
+            "absolute_pearson_correlation": 0.954307134982748
+        },
+        {
+            "sensor_a": "TP2",
+            "sensor_b": "DV_eletric",
+            "pearson_correlation": 0.9473962481728759,
+            "spearman_correlation": 0.61226253852967,
+            "absolute_pearson_correlation": 0.9473962481728759
+        },
+        {
+            "sensor_a": "TP2",
+            "sensor_b": "MPG",
+            "pearson_correlation": -0.941249949636361,
+            "spearman_correlation": -0.6074257369913069,
+            "absolute_pearson_correlation": 0.941249949636361
+        }
+    ],
+    "ranked_correlation_pairs": [
+        {
+            "sensor_a": "TP3",
+            "sensor_b": "Reservoirs",
+            "pearson_correlation": 0.9999933936786731,
+            "spearman_correlation": 0.9999922724731748,
+            "absolute_pearson_correlation": 0.9999933936786731
+        },
+        {
+            "sensor_a": "COMP",
+            "sensor_b": "MPG",
+            "pearson_correlation": 0.984554992140799,
+            "spearman_correlation": 0.9845549921408301,
+            "absolute_pearson_correlation": 0.984554992140799
+        },
+        {
+            "sensor_a": "DV_eletric",
+            "sensor_b": "MPG",
+            "pearson_correlation": -0.9756408767145128,
+            "spearman_correlation": -0.9756408767420364,
+            "absolute_pearson_correlation": 0.9756408767145128
+        },
+        {
+            "sensor_a": "H1",
+            "sensor_b": "COMP",
+            "pearson_correlation": 0.9714185863963491,
+            "spearman_correlation": 0.6296793036345201,
+            "absolute_pearson_correlation": 0.9714185863963491
+        },
+        {
+            "sensor_a": "TP2",
+            "sensor_b": "H1",
+            "pearson_correlation": -0.9612688664809516,
+            "spearman_correlation": -0.39069916803360144,
+            "absolute_pearson_correlation": 0.9612688664809516
+        },
+        {
+            "sensor_a": "COMP",
+            "sensor_b": "DV_eletric",
+            "pearson_correlation": -0.9593065447312922,
+            "spearman_correlation": -0.959306544720685,
+            "absolute_pearson_correlation": 0.9593065447312922
+        },
+        {
+            "sensor_a": "H1",
+            "sensor_b": "DV_eletric",
+            "pearson_correlation": -0.9586629634571514,
+            "spearman_correlation": -0.6035314237230812,
+            "absolute_pearson_correlation": 0.9586629634571514
+        },
+        {
+            "sensor_a": "TP2",
+            "sensor_b": "COMP",
+            "pearson_correlation": -0.9555208082807904,
+            "spearman_correlation": -0.6262280652950651,
+            "absolute_pearson_correlation": 0.9555208082807904
+        },
+        {
+            "sensor_a": "H1",
+            "sensor_b": "MPG",
+            "pearson_correlation": 0.954307134982748,
+            "spearman_correlation": 0.6075541464835229,
+            "absolute_pearson_correlation": 0.954307134982748
+        },
+        {
+            "sensor_a": "TP2",
+            "sensor_b": "DV_eletric",
+            "pearson_correlation": 0.9473962481728759,
+            "spearman_correlation": 0.61226253852967,
+            "absolute_pearson_correlation": 0.9473962481728759
+        },
+        {
+            "sensor_a": "TP2",
+            "sensor_b": "MPG",
+            "pearson_correlation": -0.941249949636361,
+            "spearman_correlation": -0.6074257369913069,
+            "absolute_pearson_correlation": 0.941249949636361
+        },
+        {
+            "sensor_a": "TP2",
+            "sensor_b": "Motor_current",
+            "pearson_correlation": 0.6974799869525453,
+            "spearman_correlation": 0.35796271730633833,
+            "absolute_pearson_correlation": 0.6974799869525453
+        },
+        {
+            "sensor_a": "Motor_current",
+            "sensor_b": "DV_eletric",
+            "pearson_correlation": 0.6898283151991266,
+            "spearman_correlation": 0.6260866647022362,
+            "absolute_pearson_correlation": 0.6898283151991266
+        },
+        {
+            "sensor_a": "Motor_current",
+            "sensor_b": "MPG",
+            "pearson_correlation": -0.6835434744834893,
+            "spearman_correlation": -0.6199545121704123,
+            "absolute_pearson_correlation": 0.6835434744834893
+        },
+        {
+            "sensor_a": "Motor_current",
+            "sensor_b": "COMP",
+            "pearson_correlation": -0.6813259003735411,
+            "spearman_correlation": -0.6148877282521401,
+            "absolute_pearson_correlation": 0.6813259003735411
+        },
+        {
+            "sensor_a": "COMP",
+            "sensor_b": "Towers",
+            "pearson_correlation": 0.6688035573919164,
+            "spearman_correlation": 0.668803557400246,
+            "absolute_pearson_correlation": 0.6688035573919164
+        },
+        {
+            "sensor_a": "Towers",
+            "sensor_b": "MPG",
+            "pearson_correlation": 0.6584738811917383,
+            "spearman_correlation": 0.6584738812001257,
+            "absolute_pearson_correlation": 0.6584738811917383
+        },
+        {
+            "sensor_a": "H1",
+            "sensor_b": "Towers",
+            "pearson_correlation": 0.6289640017751887,
+            "spearman_correlation": 0.41060085558474907,
+            "absolute_pearson_correlation": 0.6289640017751887
+        },
+        {
+            "sensor_a": "TP2",
+            "sensor_b": "Towers",
+            "pearson_correlation": -0.6164053242127283,
+            "spearman_correlation": -0.40461107073658453,
+            "absolute_pearson_correlation": 0.6164053242127283
+        },
+        {
+            "sensor_a": "DV_eletric",
+            "sensor_b": "Towers",
+            "pearson_correlation": -0.607211360587492,
+            "spearman_correlation": -0.6072113605768518,
+            "absolute_pearson_correlation": 0.607211360587492
+        },
+        {
+            "sensor_a": "H1",
+            "sensor_b": "Motor_current",
+            "pearson_correlation": -0.6001783427162147,
+            "spearman_correlation": 0.007653184134126598,
+            "absolute_pearson_correlation": 0.6001783427162147
+        },
+        {
+            "sensor_a": "Oil_temperature",
+            "sensor_b": "Motor_current",
+            "pearson_correlation": 0.5287390341828087,
+            "spearman_correlation": 0.49366948703693775,
+            "absolute_pearson_correlation": 0.5287390341828087
+        },
+        {
+            "sensor_a": "Motor_current",
+            "sensor_b": "Towers",
+            "pearson_correlation": -0.4394212359402057,
+            "spearman_correlation": -0.39703081086356773,
+            "absolute_pearson_correlation": 0.4394212359402057
+        },
+        {
+            "sensor_a": "DV_pressure",
+            "sensor_b": "DV_eletric",
+            "pearson_correlation": 0.42781300071321815,
+            "spearman_correlation": 0.2424626964465939,
+            "absolute_pearson_correlation": 0.42781300071321815
+        },
+        {
+            "sensor_a": "H1",
+            "sensor_b": "DV_pressure",
+            "pearson_correlation": -0.42551261672980645,
+            "spearman_correlation": -0.14946379894784853,
+            "absolute_pearson_correlation": 0.42551261672980645
+        },
+        {
+            "sensor_a": "DV_pressure",
+            "sensor_b": "COMP",
+            "pearson_correlation": -0.4239917633412608,
+            "spearman_correlation": -0.2579319070596019,
+            "absolute_pearson_correlation": 0.4239917633412608
+        },
+        {
+            "sensor_a": "DV_pressure",
+            "sensor_b": "MPG",
+            "pearson_correlation": -0.41728400046472086,
+            "spearman_correlation": -0.24570062699691578,
+            "absolute_pearson_correlation": 0.41728400046472086
+        },
+        {
+            "sensor_a": "TP2",
+            "sensor_b": "DV_pressure",
+            "pearson_correlation": 0.41502543281046844,
+            "spearman_correlation": 0.5503808189949441,
+            "absolute_pearson_correlation": 0.41502543281046844
+        },
+        {
+            "sensor_a": "TP3",
+            "sensor_b": "Motor_current",
+            "pearson_correlation": 0.413756309937498,
+            "spearman_correlation": 0.4531061412292151,
+            "absolute_pearson_correlation": 0.413756309937498
+        },
+        {
+            "sensor_a": "Reservoirs",
+            "sensor_b": "Motor_current",
+            "pearson_correlation": 0.4126913564239166,
+            "spearman_correlation": 0.4520280429217494,
+            "absolute_pearson_correlation": 0.4126913564239166
+        },
+        {
+            "sensor_a": "Reservoirs",
+            "sensor_b": "Oil_temperature",
+            "pearson_correlation": 0.4016473969497379,
+            "spearman_correlation": 0.4336400490880371,
+            "absolute_pearson_correlation": 0.4016473969497379
+        },
+        {
+            "sensor_a": "TP3",
+            "sensor_b": "Oil_temperature",
+            "pearson_correlation": 0.40161626000991596,
+            "spearman_correlation": 0.43345268909545853,
+            "absolute_pearson_correlation": 0.40161626000991596
+        },
+        {
+            "sensor_a": "DV_pressure",
+            "sensor_b": "Oil_temperature",
+            "pearson_correlation": 0.33969724632183224,
+            "spearman_correlation": 0.4378655652024712,
+            "absolute_pearson_correlation": 0.33969724632183224
+        },
+        {
+            "sensor_a": "Reservoirs",
+            "sensor_b": "LPS",
+            "pearson_correlation": -0.32523526169193867,
+            "spearman_correlation": -0.10108778004124838,
+            "absolute_pearson_correlation": 0.32523526169193867
+        },
+        {
+            "sensor_a": "TP3",
+            "sensor_b": "LPS",
+            "pearson_correlation": -0.3245555487682615,
+            "spearman_correlation": -0.10108747711544211,
+            "absolute_pearson_correlation": 0.3245555487682615
+        },
+        {
+            "sensor_a": "DV_pressure",
+            "sensor_b": "Motor_current",
+            "pearson_correlation": 0.30216036345807584,
+            "spearman_correlation": 0.024378832809408415,
+            "absolute_pearson_correlation": 0.30216036345807584
+        },
+        {
+            "sensor_a": "Pressure_switch",
+            "sensor_b": "Caudal_impulses",
+            "pearson_correlation": 0.29125274128037254,
+            "spearman_correlation": 0.29125274128396084,
+            "absolute_pearson_correlation": 0.29125274128037254
+        },
+        {
+            "sensor_a": "DV_pressure",
+            "sensor_b": "Towers",
+            "pearson_correlation": -0.2852555956725297,
+            "spearman_correlation": -0.1545503160981709,
+            "absolute_pearson_correlation": 0.2852555956725297
+        },
+        {
+            "sensor_a": "Towers",
+            "sensor_b": "Pressure_switch",
+            "pearson_correlation": 0.262536264687128,
+            "spearman_correlation": 0.2625362646895736,
+            "absolute_pearson_correlation": 0.262536264687128
+        },
+        {
+            "sensor_a": "TP2",
+            "sensor_b": "Oil_temperature",
+            "pearson_correlation": 0.2507097444463205,
+            "spearman_correlation": 0.3572513402846087,
+            "absolute_pearson_correlation": 0.2507097444463205
+        },
+        {
+            "sensor_a": "Oil_temperature",
+            "sensor_b": "DV_eletric",
+            "pearson_correlation": 0.24167759551533996,
+            "spearman_correlation": 0.22164447751774446,
+            "absolute_pearson_correlation": 0.24167759551533996
+        },
+        {
+            "sensor_a": "Oil_temperature",
+            "sensor_b": "MPG",
+            "pearson_correlation": -0.23915439383403508,
+            "spearman_correlation": -0.22065514076754,
+            "absolute_pearson_correlation": 0.23915439383403508
+        },
+        {
+            "sensor_a": "Oil_temperature",
+            "sensor_b": "COMP",
+            "pearson_correlation": -0.23367709565484715,
+            "spearman_correlation": -0.21479955370838774,
+            "absolute_pearson_correlation": 0.23367709565484715
+        },
+        {
+            "sensor_a": "H1",
+            "sensor_b": "Reservoirs",
+            "pearson_correlation": 0.22603726110558187,
+            "spearman_correlation": 0.7286726023034737,
+            "absolute_pearson_correlation": 0.22603726110558187
+        },
+        {
+            "sensor_a": "TP3",
+            "sensor_b": "H1",
+            "pearson_correlation": 0.22486692391802504,
+            "spearman_correlation": 0.7279161999713203,
+            "absolute_pearson_correlation": 0.22486692391802504
+        },
+        {
+            "sensor_a": "Pressure_switch",
+            "sensor_b": "Oil_level",
+            "pearson_correlation": 0.2238124021322705,
+            "spearman_correlation": 0.22381240212170672,
+            "absolute_pearson_correlation": 0.2238124021322705
+        },
+        {
+            "sensor_a": "COMP",
+            "sensor_b": "Pressure_switch",
+            "pearson_correlation": 0.18316028717804228,
+            "spearman_correlation": 0.18316028717859634,
+            "absolute_pearson_correlation": 0.18316028717804228
+        },
+        {
+            "sensor_a": "MPG",
+            "sensor_b": "Pressure_switch",
+            "pearson_correlation": 0.1802497695430844,
+            "spearman_correlation": 0.1802497695436646,
+            "absolute_pearson_correlation": 0.1802497695430844
+        },
+        {
+            "sensor_a": "H1",
+            "sensor_b": "Oil_temperature",
+            "pearson_correlation": -0.16181011523929661,
+            "spearman_correlation": 0.25325525367714835,
+            "absolute_pearson_correlation": 0.16181011523929661
+        },
+        {
+            "sensor_a": "Oil_temperature",
+            "sensor_b": "Towers",
+            "pearson_correlation": -0.15453096602296826,
+            "spearman_correlation": -0.14125847231817343,
+            "absolute_pearson_correlation": 0.15453096602296826
+        },
+        {
+            "sensor_a": "DV_pressure",
+            "sensor_b": "Reservoirs",
+            "pearson_correlation": -0.15307955386884028,
+            "spearman_correlation": -0.05727510320089461,
+            "absolute_pearson_correlation": 0.15307955386884028
+        },
+        {
+            "sensor_a": "TP3",
+            "sensor_b": "DV_pressure",
+            "pearson_correlation": -0.15307356522824886,
+            "spearman_correlation": -0.05844070269074427,
+            "absolute_pearson_correlation": 0.15307356522824886
+        },
+        {
+            "sensor_a": "Oil_temperature",
+            "sensor_b": "Oil_level",
+            "pearson_correlation": -0.14523917581575868,
+            "spearman_correlation": -0.16087696587091976,
+            "absolute_pearson_correlation": 0.14523917581575868
+        },
+        {
+            "sensor_a": "DV_eletric",
+            "sensor_b": "LPS",
+            "pearson_correlation": 0.13392236826287204,
+            "spearman_correlation": 0.13392236826136175,
+            "absolute_pearson_correlation": 0.13392236826287204
+        },
+        {
+            "sensor_a": "H1",
+            "sensor_b": "LPS",
+            "pearson_correlation": -0.13317802241485904,
+            "spearman_correlation": -0.08007987877661224,
+            "absolute_pearson_correlation": 0.13317802241485904
+        },
+        {
+            "sensor_a": "COMP",
+            "sensor_b": "LPS",
+            "pearson_correlation": -0.1327268518355249,
+            "spearman_correlation": -0.13272685183591015,
+            "absolute_pearson_correlation": 0.1327268518355249
+        },
+        {
+            "sensor_a": "MPG",
+            "sensor_b": "LPS",
+            "pearson_correlation": -0.13067688456578316,
+            "spearman_correlation": -0.1306768845661861,
+            "absolute_pearson_correlation": 0.13067688456578316
+        },
+        {
+            "sensor_a": "Reservoirs",
+            "sensor_b": "COMP",
+            "pearson_correlation": 0.1045086164886796,
+            "spearman_correlation": 0.0747643179271767,
+            "absolute_pearson_correlation": 0.1045086164886796
+        },
+        {
+            "sensor_a": "TP3",
+            "sensor_b": "COMP",
+            "pearson_correlation": 0.10329497344350608,
+            "spearman_correlation": 0.07364279246860592,
+            "absolute_pearson_correlation": 0.10329497344350608
+        },
+        {
+            "sensor_a": "MPG",
+            "sensor_b": "Caudal_impulses",
+            "pearson_correlation": 0.09449669865831226,
+            "spearman_correlation": 0.09449669865977497,
+            "absolute_pearson_correlation": 0.09449669865831226
+        },
+        {
+            "sensor_a": "Towers",
+            "sensor_b": "LPS",
+            "pearson_correlation": -0.0924522070270521,
+            "spearman_correlation": -0.09245220702790777,
+            "absolute_pearson_correlation": 0.0924522070270521
+        },
+        {
+            "sensor_a": "Reservoirs",
+            "sensor_b": "MPG",
+            "pearson_correlation": 0.0895549634312633,
+            "spearman_correlation": 0.05937486812753544,
+            "absolute_pearson_correlation": 0.0895549634312633
+        },
+        {
+            "sensor_a": "TP3",
+            "sensor_b": "MPG",
+            "pearson_correlation": 0.08834323218237393,
+            "spearman_correlation": 0.05826858974397076,
+            "absolute_pearson_correlation": 0.08834323218237393
+        },
+        {
+            "sensor_a": "DV_pressure",
+            "sensor_b": "Pressure_switch",
+            "pearson_correlation": -0.08828456384542661,
+            "spearman_correlation": -0.05048257362746716,
+            "absolute_pearson_correlation": 0.08828456384542661
+        },
+        {
+            "sensor_a": "Towers",
+            "sensor_b": "Caudal_impulses",
+            "pearson_correlation": 0.08721401315066597,
+            "spearman_correlation": 0.08721401315254758,
+            "absolute_pearson_correlation": 0.08721401315066597
+        },
+        {
+            "sensor_a": "Reservoirs",
+            "sensor_b": "DV_eletric",
+            "pearson_correlation": -0.07964004552176036,
+            "spearman_correlation": -0.047153245579002266,
+            "absolute_pearson_correlation": 0.07964004552176036
+        },
+        {
+            "sensor_a": "TP3",
+            "sensor_b": "DV_eletric",
+            "pearson_correlation": -0.0784277856278251,
+            "spearman_correlation": -0.04604781955955078,
+            "absolute_pearson_correlation": 0.0784277856278251
+        },
+        {
+            "sensor_a": "Oil_level",
+            "sensor_b": "Caudal_impulses",
+            "pearson_correlation": 0.07025928106037721,
+            "spearman_correlation": 0.07025928105768064,
+            "absolute_pearson_correlation": 0.07025928106037721
+        },
+        {
+            "sensor_a": "TP2",
+            "sensor_b": "Pressure_switch",
+            "pearson_correlation": -0.06953154534951891,
+            "spearman_correlation": -0.047225783968868736,
+            "absolute_pearson_correlation": 0.06953154534951891
+        },
+        {
+            "sensor_a": "Oil_temperature",
+            "sensor_b": "Caudal_impulses",
+            "pearson_correlation": -0.0681198614515542,
+            "spearman_correlation": -0.078311422900239,
+            "absolute_pearson_correlation": 0.0681198614515542
+        },
+        {
+            "sensor_a": "Reservoirs",
+            "sensor_b": "Towers",
+            "pearson_correlation": 0.06572885906647391,
+            "spearman_correlation": 0.04490117462708855,
+            "absolute_pearson_correlation": 0.06572885906647391
+        },
+        {
+            "sensor_a": "TP3",
+            "sensor_b": "Towers",
+            "pearson_correlation": 0.06493738981935618,
+            "spearman_correlation": 0.044186604588504354,
+            "absolute_pearson_correlation": 0.06493738981935618
+        },
+        {
+            "sensor_a": "H1",
+            "sensor_b": "Pressure_switch",
+            "pearson_correlation": 0.06476873783472883,
+            "spearman_correlation": 0.06412330023854154,
+            "absolute_pearson_correlation": 0.06476873783472883
+        },
+        {
+            "sensor_a": "DV_pressure",
+            "sensor_b": "Oil_level",
+            "pearson_correlation": 0.05851950286223544,
+            "spearman_correlation": -0.12386775629084076,
+            "absolute_pearson_correlation": 0.05851950286223544
+        },
+        {
+            "sensor_a": "Oil_temperature",
+            "sensor_b": "LPS",
+            "pearson_correlation": -0.05798858608445696,
+            "spearman_correlation": -0.02593804259609918,
+            "absolute_pearson_correlation": 0.05798858608445696
+        },
+        {
+            "sensor_a": "TP2",
+            "sensor_b": "LPS",
+            "pearson_correlation": 0.05765099903820489,
+            "spearman_correlation": 0.05433704950174647,
+            "absolute_pearson_correlation": 0.05765099903820489
+        },
+        {
+            "sensor_a": "Towers",
+            "sensor_b": "Oil_level",
+            "pearson_correlation": 0.056029094890598416,
+            "spearman_correlation": 0.056029094892449366,
+            "absolute_pearson_correlation": 0.056029094890598416
+        },
+        {
+            "sensor_a": "Motor_current",
+            "sensor_b": "LPS",
+            "pearson_correlation": 0.05366386550308916,
+            "spearman_correlation": 0.03754316960875797,
+            "absolute_pearson_correlation": 0.05366386550308916
+        },
+        {
+            "sensor_a": "TP3",
+            "sensor_b": "Caudal_impulses",
+            "pearson_correlation": -0.053179030955213646,
+            "spearman_correlation": -0.05281026483714705,
+            "absolute_pearson_correlation": 0.053179030955213646
+        },
+        {
+            "sensor_a": "MPG",
+            "sensor_b": "Oil_level",
+            "pearson_correlation": 0.05303221345024011,
+            "spearman_correlation": 0.05303221345030501,
+            "absolute_pearson_correlation": 0.05303221345024011
+        },
+        {
+            "sensor_a": "Reservoirs",
+            "sensor_b": "Caudal_impulses",
+            "pearson_correlation": -0.052299684008978074,
+            "spearman_correlation": -0.05191848309505348,
+            "absolute_pearson_correlation": 0.052299684008978074
+        },
+        {
+            "sensor_a": "Motor_current",
+            "sensor_b": "Caudal_impulses",
+            "pearson_correlation": -0.05114483296515016,
+            "spearman_correlation": -0.048759241743032256,
+            "absolute_pearson_correlation": 0.05114483296515016
+        },
+        {
+            "sensor_a": "COMP",
+            "sensor_b": "Caudal_impulses",
+            "pearson_correlation": 0.05072509629695118,
+            "spearman_correlation": 0.05072509629773627,
+            "absolute_pearson_correlation": 0.05072509629695118
+        },
+        {
+            "sensor_a": "Motor_current",
+            "sensor_b": "Pressure_switch",
+            "pearson_correlation": -0.047002766735948213,
+            "spearman_correlation": -0.04278570530980384,
+            "absolute_pearson_correlation": 0.047002766735948213
+        },
+        {
+            "sensor_a": "DV_pressure",
+            "sensor_b": "Caudal_impulses",
+            "pearson_correlation": 0.042387915013077336,
+            "spearman_correlation": 0.23073820185685862,
+            "absolute_pearson_correlation": 0.042387915013077336
+        },
+        {
+            "sensor_a": "Reservoirs",
+            "sensor_b": "Oil_level",
+            "pearson_correlation": -0.03283247909363896,
+            "spearman_correlation": -0.02901317462594537,
+            "absolute_pearson_correlation": 0.03283247909363896
+        },
+        {
+            "sensor_a": "TP3",
+            "sensor_b": "Oil_level",
+            "pearson_correlation": -0.032829280751260355,
+            "spearman_correlation": -0.028983331943043127,
+            "absolute_pearson_correlation": 0.032829280751260355
+        },
+        {
+            "sensor_a": "Motor_current",
+            "sensor_b": "Oil_level",
+            "pearson_correlation": -0.03279280408044515,
+            "spearman_correlation": -0.04766276252018945,
+            "absolute_pearson_correlation": 0.03279280408044515
+        },
+        {
+            "sensor_a": "Reservoirs",
+            "sensor_b": "Pressure_switch",
+            "pearson_correlation": 0.025352231136330443,
+            "spearman_correlation": 0.03383316914251098,
+            "absolute_pearson_correlation": 0.025352231136330443
+        },
+        {
+            "sensor_a": "TP3",
+            "sensor_b": "Pressure_switch",
+            "pearson_correlation": 0.025239703195468536,
+            "spearman_correlation": 0.03373892092288856,
+            "absolute_pearson_correlation": 0.025239703195468536
+        },
+        {
+            "sensor_a": "DV_eletric",
+            "sensor_b": "Caudal_impulses",
+            "pearson_correlation": -0.025202001893367635,
+            "spearman_correlation": -0.025202001893393368,
+            "absolute_pearson_correlation": 0.025202001893367635
+        },
+        {
+            "sensor_a": "H1",
+            "sensor_b": "Oil_level",
+            "pearson_correlation": -0.020690692603035087,
+            "spearman_correlation": -0.026294815695214073,
+            "absolute_pearson_correlation": 0.020690692603035087
+        },
+        {
+            "sensor_a": "Oil_temperature",
+            "sensor_b": "Pressure_switch",
+            "pearson_correlation": -0.019559861504657206,
+            "spearman_correlation": -0.02405708842190077,
+            "absolute_pearson_correlation": 0.019559861504657206
+        },
+        {
+            "sensor_a": "COMP",
+            "sensor_b": "Oil_level",
+            "pearson_correlation": 0.01797400806995762,
+            "spearman_correlation": 0.017974008069982908,
+            "absolute_pearson_correlation": 0.01797400806995762
+        },
+        {
+            "sensor_a": "LPS",
+            "sensor_b": "Oil_level",
+            "pearson_correlation": 0.01646473084653598,
+            "spearman_correlation": 0.016464730846504825,
+            "absolute_pearson_correlation": 0.01646473084653598
+        },
+        {
+            "sensor_a": "LPS",
+            "sensor_b": "Caudal_impulses",
+            "pearson_correlation": 0.015176322780418887,
+            "spearman_correlation": 0.015176322780608306,
+            "absolute_pearson_correlation": 0.015176322780418887
+        },
+        {
+            "sensor_a": "DV_eletric",
+            "sensor_b": "Pressure_switch",
+            "pearson_correlation": 0.01428925196826544,
+            "spearman_correlation": 0.01428925196808421,
+            "absolute_pearson_correlation": 0.01428925196826544
+        },
+        {
+            "sensor_a": "TP2",
+            "sensor_b": "Oil_level",
+            "pearson_correlation": 0.013033427617436682,
+            "spearman_correlation": -0.05955030585118099,
+            "absolute_pearson_correlation": 0.013033427617436682
+        },
+        {
+            "sensor_a": "TP2",
+            "sensor_b": "Reservoirs",
+            "pearson_correlation": -0.012402913892305661,
+            "spearman_correlation": 0.004138149913359737,
+            "absolute_pearson_correlation": 0.012402913892305661
+        },
+        {
+            "sensor_a": "DV_pressure",
+            "sensor_b": "LPS",
+            "pearson_correlation": 0.011927599285518606,
+            "spearman_correlation": 0.01709057525568825,
+            "absolute_pearson_correlation": 0.011927599285518606
+        },
+        {
+            "sensor_a": "TP2",
+            "sensor_b": "TP3",
+            "pearson_correlation": -0.011160555113017442,
+            "spearman_correlation": 0.004374183170287763,
+            "absolute_pearson_correlation": 0.011160555113017442
+        },
+        {
+            "sensor_a": "TP2",
+            "sensor_b": "Caudal_impulses",
+            "pearson_correlation": -0.010396886604433851,
+            "spearman_correlation": 0.013317217074451482,
+            "absolute_pearson_correlation": 0.010396886604433851
+        },
+        {
+            "sensor_a": "LPS",
+            "sensor_b": "Pressure_switch",
+            "pearson_correlation": 0.00372866603497394,
+            "spearman_correlation": 0.003728666034968405,
+            "absolute_pearson_correlation": 0.00372866603497394
+        },
+        {
+            "sensor_a": "DV_eletric",
+            "sensor_b": "Oil_level",
+            "pearson_correlation": 0.0024782651585284108,
+            "spearman_correlation": 0.00247826515849232,
+            "absolute_pearson_correlation": 0.0024782651585284108
+        },
+        {
+            "sensor_a": "H1",
+            "sensor_b": "Caudal_impulses",
+            "pearson_correlation": -0.001900092882070773,
+            "spearman_correlation": -0.032863640371176034,
+            "absolute_pearson_correlation": 0.001900092882070773
+        }
+    ]
+}

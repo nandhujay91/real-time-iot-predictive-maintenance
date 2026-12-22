@@ -1,0 +1,157 @@
+{
+    "dataset": "data\\processed\\metropt3_cleaned.csv",
+    "total_rows": 1516948,
+    "numeric_columns": 15,
+    "statistics": {
+        "TP2": {
+            "count": 1516948,
+            "minimum": -0.032,
+            "maximum": 10.676,
+            "mean": 1.3678259663482208,
+            "standard_deviation": 3.2509296807037575,
+            "zero_count": 112,
+            "one_count": 4,
+            "is_binary": false
+        },
+        "TP3": {
+            "count": 1516948,
+            "minimum": 0.7300000000000004,
+            "maximum": 10.302,
+            "mean": 8.984610701223774,
+            "standard_deviation": 0.6390950863089343,
+            "zero_count": 0,
+            "one_count": 0,
+            "is_binary": false
+        },
+        "H1": {
+            "count": 1516948,
+            "minimum": -0.0360000000000013,
+            "maximum": 10.288,
+            "mean": 7.5681549004975786,
+            "standard_deviation": 3.333199565289425,
+            "zero_count": 384,
+            "one_count": 1,
+            "is_binary": false
+        },
+        "DV_pressure": {
+            "count": 1516948,
+            "minimum": -0.032,
+            "maximum": 9.844,
+            "mean": 0.055956189665038424,
+            "standard_deviation": 0.3824015460354256,
+            "zero_count": 397,
+            "one_count": 12,
+            "is_binary": false
+        },
+        "Reservoirs": {
+            "count": 1516948,
+            "minimum": 0.7119999999999997,
+            "maximum": 10.3,
+            "mean": 8.985233443730436,
+            "standard_deviation": 0.638307041859616,
+            "zero_count": 0,
+            "one_count": 0,
+            "is_binary": false
+        },
+        "Oil_temperature": {
+            "count": 1516948,
+            "minimum": 15.400000000000006,
+            "maximum": 89.05000000000001,
+            "mean": 62.644181738596174,
+            "standard_deviation": 6.51626108944505,
+            "zero_count": 0,
+            "one_count": 0,
+            "is_binary": false
+        },
+        "Motor_current": {
+            "count": 1516948,
+            "minimum": 0.0199999999999995,
+            "maximum": 9.295,
+            "mean": 2.0501708034817274,
+            "standard_deviation": 2.3020534138867568,
+            "zero_count": 0,
+            "one_count": 2,
+            "is_binary": false
+        },
+        "COMP": {
+            "count": 1516948,
+            "minimum": 0.0,
+            "maximum": 1.0,
+            "mean": 0.8369568370174851,
+            "standard_deviation": 0.369405170435161,
+            "zero_count": 247328,
+            "one_count": 1269620,
+            "is_binary": true
+        },
+        "DV_eletric": {
+            "count": 1516948,
+            "minimum": 0.0,
+            "maximum": 1.0,
+            "mean": 0.160610647167866,
+            "standard_deviation": 0.36717156215682323,
+            "zero_count": 1273310,
+            "one_count": 243638,
+            "is_binary": true
+        },
+        "Towers": {
+            "count": 1516948,
+            "minimum": 0.0,
+            "maximum": 1.0,
+            "mean": 0.9198482742981302,
+            "standard_deviation": 0.271528037541961,
+            "zero_count": 121586,
+            "one_count": 1395362,
+            "is_binary": true
+        },
+        "MPG": {
+            "count": 1516948,
+            "minimum": 0.0,
+            "maximum": 1.0,
+            "mean": 0.8326640069402511,
+            "standard_deviation": 0.3732757028504328,
+            "zero_count": 253840,
+            "one_count": 1263108,
+            "is_binary": true
+        },
+        "LPS": {
+            "count": 1516948,
+            "minimum": 0.0,
+            "maximum": 1.0,
+            "mean": 0.0034200249448234216,
+            "standard_deviation": 0.05838090973113035,
+            "zero_count": 1511760,
+            "one_count": 5188,
+            "is_binary": true
+        },
+        "Pressure_switch": {
+            "count": 1516948,
+            "minimum": 0.0,
+            "maximum": 1.0,
+            "mean": 0.9914367532703824,
+            "standard_deviation": 0.09214077887547245,
+            "zero_count": 12990,
+            "one_count": 1503958,
+            "is_binary": true
+        },
+        "Oil_level": {
+            "count": 1516948,
+            "minimum": 0.0,
+            "maximum": 1.0,
+            "mean": 0.904155580810944,
+            "standard_deviation": 0.29437785858676263,
+            "zero_count": 145391,
+            "one_count": 1371557,
+            "is_binary": true
+        },
+        "Caudal_impulses": {
+            "count": 1516948,
+            "minimum": 0.0,
+            "maximum": 1.0,
+            "mean": 0.9371066114329561,
+            "standard_deviation": 0.24277118670573733,
+            "zero_count": 95406,
+            "one_count": 1421542,
+            "is_binary": true
+        }
+    }
+}

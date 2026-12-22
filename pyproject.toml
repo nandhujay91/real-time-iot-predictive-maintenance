@@ -9,11 +9,13 @@ authors = [
     { name = "Nandini Arjunan", email = "nandhujay91@gmail.com" }
 ]
 dependencies = [
+    "matplotlib>=3.11.2",
     "numpy",
     "pandas",
     "pydantic-settings",
     "python-dotenv",
     "pyyaml",
+    "scipy>=1.17.1",
 ]
 
 [dependency-groups]
@@ -24,6 +26,7 @@ dev = [
     "mypy",
     "pandas-stubs>=3.1.2.261202",
     "types-pyyaml>=6.0.12.20261220",
+    "scipy-stubs>=1.17.1.5",
 ]
 
 [build-system]

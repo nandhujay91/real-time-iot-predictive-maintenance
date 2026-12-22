@@ -1,0 +1,154 @@
+{
+    "dataset": "metropt3_cleaned.csv",
+    "total_records": 1516948,
+    "valid_state_observations": 1516948,
+    "invalid_timestamps": 0,
+    "invalid_states": 0,
+    "gap_threshold_seconds": 20.0,
+    "recording_gaps_detected": 351,
+    "state_definitions": {
+        "0": "not_operating",
+        "1": "operating"
+    },
+    "state_analysis": {
+        "not_operating": {
+            "state_value": 0,
+            "observations": 247328,
+            "percentage": 16.30431629825149,
+            "continuous_duration_seconds": 2509430.0,
+            "recorded_runs": 16969,
+            "average_run_duration_seconds": 147.88319877423538,
+            "minimum_run_duration_seconds": 0.0,
+            "maximum_run_duration_seconds": 180732.0,
+            "sensor_statistics": {
+                "TP2": {
+                    "count": 247328,
+                    "mean": 8.405802529426325,
+                    "std": 2.3000455640129935,
+                    "min": -0.0279999999999986,
+                    "max": 10.64
+                },
+                "TP3": {
+                    "count": 247328,
+                    "mean": 8.835040610043498,
+                    "std": 0.8977416959419627,
+                    "min": 0.7300000000000004,
+                    "max": 10.288
+                },
+                "H1": {
+                    "count": 247328,
+                    "mean": 0.23201141803527037,
+                    "std": 1.4183356237160307,
+                    "min": -0.0360000000000013,
+                    "max": 10.144
+                },
+                "DV_pressure": {
+                    "count": 247328,
+                    "mean": 0.423303742399231,
+                    "std": 0.8044622133632033,
+                    "min": -0.032,
+                    "max": 9.844
+                },
+                "Reservoirs": {
+                    "count": 247328,
+                    "mean": 8.834092605774527,
+                    "std": 0.8968122851548169,
+                    "min": 0.7119999999999997,
+                    "max": 10.29
+                },
+                "Oil_temperature": {
+                    "count": 247328,
+                    "mean": 66.09414694254271,
+                    "std": 7.9611118140192225,
+                    "min": 15.400000000000006,
+                    "max": 89.05000000000001
+                },
+                "Motor_current": {
+                    "count": 247328,
+                    "mean": 5.603785903735952,
+                    "std": 1.0135889049812707,
+                    "min": 0.0199999999999995,
+                    "max": 9.295
+                }
+            }
+        },
+        "operating": {
+            "state_value": 1,
+            "observations": 1269620,
+            "percentage": 83.69568370174851,
+            "continuous_duration_seconds": 12633447.0,
+            "recorded_runs": 17072,
+            "average_run_duration_seconds": 740.009782099344,
+            "minimum_run_duration_seconds": 0.0,
+            "maximum_run_duration_seconds": 2735.0,
+            "sensor_statistics": {
+                "TP2": {
+                    "count": 1269620,
+                    "mean": -0.003205261416861287,
+                    "std": 0.2603304708071259,
+                    "min": -0.032,
+                    "max": 10.676
+                },
+                "TP3": {
+                    "count": 1269620,
+                    "mean": 9.013747664650765,
+                    "std": 0.5707904126155949,
+                    "min": 7.314,
+                    "max": 10.302
+                },
+                "H1": {
+                    "count": 1269620,
+                    "mean": 8.997270458879543,
+                    "std": 0.5967275862219709,
+                    "min": -0.0180000000000006,
+                    "max": 10.288
+                },
+                "DV_pressure": {
+                    "count": 1269620,
+                    "mean": -0.015604856571397766,
+                    "std": 0.1312986725559116,
+                    "min": -0.032,
+                    "max": 6.885999999999999
+                },
+                "Reservoirs": {
+                    "count": 1269620,
+                    "mean": 9.014676396086674,
+                    "std": 0.5699244822206413,
+                    "min": 7.314,
+                    "max": 10.3
+                },
+                "Oil_temperature": {
+                    "count": 1269620,
+                    "mean": 61.9721121477659,
+                    "std": 5.967960524152794,
+                    "min": 33.92500000000001,
+                    "max": 82.57499999999999
+                },
+                "Motor_current": {
+                    "count": 1269620,
+                    "mean": 1.3579097210196758,
+                    "std": 1.7867336492303678,
+                    "min": 0.0199999999999995,
+                    "max": 8.6775
+                }
+            }
+        }
+    },
+    "state_transitions": {
+        "total": 33689,
+        "counts": {
+            "0_to_1": 16903,
+            "1_to_0": 16786
+        }
+    },
+    "sensor_columns_analysed": [
+        "TP2",
+        "TP3",
+        "H1",
+        "DV_pressure",
+        "Reservoirs",
+        "Oil_temperature",
+        "Motor_current"
+    ],
+    "duration_method": "Intervals between consecutive valid observations are attributed to the state at the beginning of each interval. Intervals exceeding the gap threshold are excluded. Rows with invalid timestamps or operating states break temporal continuity."
+}

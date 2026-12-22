@@ -1,0 +1,118 @@
+{
+    "dataset": "data\\processed\\metropt3_cleaned.csv",
+    "total_records": 1516948,
+    "plot_sample_size": 50000,
+    "relationships_analysed": 5,
+    "relationships": [
+        {
+            "sensor_x": "TP3",
+            "sensor_y": "Reservoirs",
+            "observations": 1516948,
+            "pearson_correlation": 0.9999933936787313,
+            "pearson_p_value": 0.0,
+            "spearman_correlation": 0.9999922724753667,
+            "spearman_p_value": 0.0,
+            "sensor_x_distribution": {
+                "mean": 8.984610701223774,
+                "std": 0.6390950863089508,
+                "min": 0.7300000000000004,
+                "max": 10.302
+            },
+            "sensor_y_distribution": {
+                "mean": 8.985233443730436,
+                "std": 0.6383070418596231,
+                "min": 0.7119999999999997,
+                "max": 10.3
+            },
+            "scatter_plot": "reports\\eda\\sensor_relationships\\tp3_vs_reservoirs.png"
+        },
+        {
+            "sensor_x": "COMP",
+            "sensor_y": "MPG",
+            "observations": 1516948,
+            "pearson_correlation": 0.9845549921410303,
+            "pearson_p_value": 0.0,
+            "spearman_correlation": 0.9845549921408133,
+            "spearman_p_value": 0.0,
+            "sensor_x_distribution": {
+                "mean": 0.8369568370174851,
+                "std": 0.36940517043516113,
+                "min": 0.0,
+                "max": 1.0
+            },
+            "sensor_y_distribution": {
+                "mean": 0.8326640069402511,
+                "std": 0.37327570285043293,
+                "min": 0.0,
+                "max": 1.0
+            },
+            "scatter_plot": "reports\\eda\\sensor_relationships\\comp_vs_mpg.png"
+        },
+        {
+            "sensor_x": "COMP",
+            "sensor_y": "DV_eletric",
+            "observations": 1516948,
+            "pearson_correlation": -0.9593065447314634,
+            "pearson_p_value": 0.0,
+            "spearman_correlation": -0.9593065447312867,
+            "spearman_p_value": 0.0,
+            "sensor_x_distribution": {
+                "mean": 0.8369568370174851,
+                "std": 0.36940517043516113,
+                "min": 0.0,
+                "max": 1.0
+            },
+            "sensor_y_distribution": {
+                "mean": 0.160610647167866,
+                "std": 0.36717156215682323,
+                "min": 0.0,
+                "max": 1.0
+            },
+            "scatter_plot": "reports\\eda\\sensor_relationships\\comp_vs_dv_eletric.png"
+        },
+        {
+            "sensor_x": "TP2",
+            "sensor_y": "H1",
+            "observations": 1516948,
+            "pearson_correlation": -0.9612688664809702,
+            "pearson_p_value": 0.0,
+            "spearman_correlation": -0.39069916803427085,
+            "spearman_p_value": 0.0,
+            "sensor_x_distribution": {
+                "mean": 1.3678259663482208,
+                "std": 3.2509296807037575,
+                "min": -0.032,
+                "max": 10.676
+            },
+            "sensor_y_distribution": {
+                "mean": 7.5681549004975786,
+                "std": 3.3331995652894286,
+                "min": -0.0360000000000013,
+                "max": 10.288
+            },
+            "scatter_plot": "reports\\eda\\sensor_relationships\\tp2_vs_h1.png"
+        },
+        {
+            "sensor_x": "H1",
+            "sensor_y": "COMP",
+            "observations": 1516948,
+            "pearson_correlation": 0.9714185863963624,
+            "pearson_p_value": 0.0,
+            "spearman_correlation": 0.6296793036334876,
+            "spearman_p_value": 0.0,
+            "sensor_x_distribution": {
+                "mean": 7.5681549004975786,
+                "std": 3.3331995652894286,
+                "min": -0.0360000000000013,
+                "max": 10.288
+            },
+            "sensor_y_distribution": {
+                "mean": 0.8369568370174851,
+                "std": 0.36940517043516113,
+                "min": 0.0,
+                "max": 1.0
+            },
+            "scatter_plot": "reports\\eda\\sensor_relationships\\h1_vs_comp.png"
+        }
+    ]
+}
