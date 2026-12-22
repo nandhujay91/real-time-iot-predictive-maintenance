@@ -1,0 +1,15 @@
+# Default code owner for the repository
+* @nandhujay91
+
+# Core application
+/src/ @nandhujay91
+
+# Infrastructure
+/infrastructure/ @nandhujay91
+/docker-compose.yml @nandhujay91
+
+# CI/CD and GitHub configuration
+/.github/ @nandhujay91
+
+# Tests
+/tests/ @nandhujay91

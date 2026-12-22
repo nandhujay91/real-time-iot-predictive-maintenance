@@ -15,21 +15,29 @@ global:
 
 scrape_configs:
 
-  # Prometheus self-monitoring
+  # ----------------------------------------
+  # 1. Prometheus self-monitoring
+  # ----------------------------------------
   - job_name: "prometheus"
     static_configs:
       - targets:
           - "localhost:9090"
 
-  # Python IoT application metrics
-  - job_name: "iot-predictive-maintenance"
-    metrics_path: "/metrics"
-    static_configs:
-      - targets:
-          - "iot-app:8000"
+  # ----------------------------------------
+  # 2. Python IoT application metrics
+  # Enable after FastAPI application is added
+  # ----------------------------------------
+  # - job_name: "iot-predictive-maintenance"
+  #   metrics_path: "/metrics"
+  #   static_configs:
+  #     - targets:
+  #         - "iot-app:8000"
 
-  # Kafka broker metrics
-  - job_name: "kafka"
-    static_configs:
-      - targets:
-          - "kafka-exporter:9308"
+  # ----------------------------------------
+  # 3. Kafka broker metrics
+  # Enable after Kafka exporter is configured
+  # ----------------------------------------
+  # - job_name: "kafka"
+  #   static_configs:
+  #     - targets:
+  #         - "kafka-exporter:9308"

@@ -1,0 +1,39 @@
+
+app:
+  environment: "production"
+  debug: false
+  timezone: "UTC"
+
+api:
+  host: "0.0.0.0"
+  port: 8000
+  workers: 4
+
+mqtt:
+  enabled: true
+  host: "${MQTT_HOST}"
+  port: 1883
+  client_id: "iot-predictive-maintenance-production"
+  keepalive: 60
+  qos: 1
+  topic: "industrial/+/sensors"
+
+kafka:
+  enabled: true
+  bootstrap_servers: "${KAFKA_BOOTSTRAP_SERVERS}"
+  client_id: "iot-predictive-maintenance-production"
+  sensor_topic: "industrial.sensor.events"
+  consumer_group: "predictive-maintenance-production-group"
+  auto_offset_reset: "latest"
+
+postgres:
+  host: "${POSTGRES_HOST}"
+  port: 5432
+  database: "iot_maintenance"
+  username: "${POSTGRES_USERNAME}"
+
+streaming:
+  batch_size: 500
+  poll_timeout_seconds: 1.0
+  max_retries: 5
+  dead_letter_topic: "industrial.sensor.events.dlq"
